@@ -4768,5 +4768,40 @@
       "Schneersohn"
     ],
     "metadataNote": "הפירוש מבוסס על מבנה השם ועל תיעוד בחב״ד של בחירת השם על שם רבי שניאור זלמן. אין בכך הוכחה לקשר משפחתי עם האדמו״רים אצל כל נושא של שם המשפחה."
+  },
+  {
+    "id": "rapoport",
+    "name": "רפפורט",
+    "latin": "Rapoport",
+    "status": "verified",
+    "meaning": "שם משפחה יהודי־אשכנזי המשלב את שם המשפחה Rapa או Rapp ואת השם Porto או Port, הקשור למקום בצפון איטליה. לפי מילון שמות המשפחה האמריקאי, החלק הראשון קשור למילה הגרמנית העתיקה־תיכונה rappe, שפירושה עורב.",
+    "history": "משפחות יהודיות בשם ראפה מתועדות בגרמניה ובאיטליה במאה ה־15. במאה ה־16 התקבע השם המשולב, ובדורות הבאים נודעו משפחות רבניות בשם רפפורט גם בפולין ובמזרח אירופה. אחד מבני המשפחה היה רבי אברהם מנחם הכהן רפא מפורטו, מחבר ״מנחה בלולה״.",
+    "sources": [
+      {
+        "title": "Dictionary of American Family Names (2022) — Rapoport, דרך Geneanet",
+        "url": "https://en.geneanet.org/surnames/RAPOPORT"
+      },
+      {
+        "title": "Encyclopaedia Judaica — Rapoport, דרך Encyclopedia.com",
+        "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/rapoport"
+      },
+      {
+        "title": "Jewish Encyclopedia — Rapoport (תיעוד היסטורי והסבר שם המשפחה)",
+        "url": "https://www.jewishencyclopedia.com/articles/12576-rapoport"
+      },
+      {
+        "title": "הספרייה הלאומית — מנחה בלולה, אברהם מנחם הכהן רפא מפורטו",
+        "url": "https://www.nli.org.il/he/books/NNL_ALEPH990020754620205171/NLI"
+      }
+    ],
+    "linguisticOrigin": "גרמנית תיכונה (לפי אחד הפירושים) ושם מקום באיטליה",
+    "historicalCommunities": "יהדות אשכנז באיטליה, גרמניה ומזרח אירופה",
+    "geographicAssociation": "צפון איטליה — פורטו מנטובאנו ליד מנטובה; לפי המילון גם פורטובופולה מצפון לוונציה עשויה להיות אפשרות.",
+    "alternateSpellings": [
+      "Rapaport",
+      "Rappaport",
+      "Rappoport"
+    ],
+    "metadataNote": "המבנה Rapa + Porto מתועד במספר מקורות. ההסבר של Rapa כעורב נתמך בסמל המשפחה ובמקורות מילוניים והיסטוריים, אך הזיהוי המדויק של המקום ואופן שילוב השמות (תוספת גאוגרפית או איחוד משפחות) אינם חד־משמעיים. אין להסיק מן השם בלבד על ייחוס לכהונה או קשר לשושלת הרבנית."
   }
 ]
