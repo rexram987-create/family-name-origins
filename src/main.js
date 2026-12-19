@@ -17,3 +17,34 @@ function detail(n){return '<div class="crumb">'+link('/','בית')+' / '+link('/
 function about(){return '<h1>כיצד נוצרו שמות משפחה?</h1><article class="detail"><p>שמות משפחה עשויים להתבסס על שמות פרטיים של אבות ואימהות, מקצועות, מקומות, תיאורים וכינויים. מקור דומה אינו מעיד בהכרח על קשר משפחתי.</p><h2>דוגמאות לתבניות לשוניות</h2><p><strong>־וביץ׳ / ־ביץ׳:</strong> סיומות פטרונימיות בחלק מהשפות הסלאביות, העשויות לציין קשר לצאצא או לאב.</p><p><strong>בן־:</strong> תחילית עברית שעשויה לציין ״בן של״.</p><p><strong>־סקי:</strong> סיומת בשפות סלאביות בעלת שימושים שונים, לעיתים קשר למקום או לשם.</p><p><strong>אל־:</strong> תווית היידוע בערבית, המופיעה בשמות רבים.</p><p>אלה הסברים כלליים בלבד, לא פירוש מאומת של שם משפחה מסוים. נרחיב את הפרק עם מקורות מחקריים.</p></article>'}
 function render(){let path=decodeURI(location.pathname).replace(/\/$/,'')||'/';let body;if(path==='/')body=home();else if(path==='/names'){activeLetter='';body=directory();}else if(path==='/about-names')body=about();else if(path.startsWith('/name/')){const id=path.split('/')[2];const n=names.find(x=>x.id===id);body=n?detail(n):'<h1>השם לא נמצא</h1>'+link('/names','חזרה למילון')}else body='<h1>העמוד לא נמצא</h1>'+link('/','לדף הבית');app.innerHTML=shell(body);document.querySelector('#home-search')?.addEventListener('submit',e=>{e.preventDefault();const q=document.querySelector('#home-q').value.trim();history.pushState({},'',q?'/names?q='+encodeURIComponent(q):'/names');render()});const input=document.querySelector('#directory-q');if(input){input.value=new URLSearchParams(location.search).get('q')||'';input.addEventListener('input',updateDirectory);document.querySelectorAll('.letter').forEach(button=>button.addEventListener('click',()=>{activeLetter=button.dataset.letter;updateDirectory()}));updateDirectory()}}
 document.addEventListener('click',e=>{const a=e.target.closest('a[href]');if(!a||a.origin!==location.origin||a.target||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;e.preventDefault();history.pushState({},'',a.pathname+a.search);render();window.scrollTo(0,0)});window.addEventListener('popstate',render);render();
+
+// Install the production app shell and its versioned offline dictionary.
+if (import.meta.env.PROD && 'serviceWorker' in navigator) {
+  let controlled = !!navigator.serviceWorker.controller;
+  let refreshed = false;
+  navigator.serviceWorker.addEventListener('controllerchange', () => {
+    if (controlled && !refreshed) {
+      refreshed = true;
+      location.reload();
+    }
+    controlled = true;
+  });
+  window.addEventListener('load', async () => {
+    try {
+      const registration = await navigator.serviceWorker.register('/sw.js', { scope: '/', updateViaCache: 'none' });
+      const check = () => {
+        if (navigator.onLine) registration.update().catch(() => {});
+      };
+      window.addEventListener('online', check);
+      document.addEventListener('visibilitychange', () => {
+        if (document.visibilityState === 'visible') check();
+      });
+      window.setInterval(() => {
+        if (document.visibilityState === 'visible') check();
+      }, 30 * 60 * 1000);
+      check();
+    } catch (error) {
+      console.warn('Offline installation unavailable:', error);
+    }
+  }, { once: true });
+}
