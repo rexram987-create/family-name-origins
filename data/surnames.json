@@ -3449,20 +3449,53 @@
     "id": "idelson",
     "name": "אידלסון",
     "latin": "Idelson",
-    "status": "unknown",
-    "meaning": null,
-    "history": "בכנסת הראשונה כיהנו חברי כנסת ובהם בבה אידלסון, מטעם מפא״י. מקור שם המשפחה אידלסון לא אומת במקור אטימולוגי ייעודי.",
+    "status": "verified",
+    "meaning": "לפי Dictionary of American Family Names, שם מטרונימי (על שם אם המשפחה) מן השם הנשי ביידיש איידל (Eydl), שמשמעו אצילה, בתוספת הסיומת סון — בן. פירוש חלופי, על שם יהודה, מוצע במקור משני אך אינו מאומת באותה מידה.",
+    "history": "שם משפחה אשכנזי. בין נושאיו היו בבה אידלסון, חברת הכנסת הראשונה מטעם מפא״י, וחוקר המוזיקה היהודית אברהם צבי אידלסון (1882–1938).",
     "sources": [
       {
         "title": "הכנסת הראשונה — בבה אידלסון (מקור לזיהוי ולכהונה בלבד)",
         "url": "https://www.knesset.gov.il/mk/heb/mkindex_current.asp"
+      },
+      {
+        "title": "Dictionary of American Family Names — Idelson (דרך FamilySearch)",
+        "url": "https://www.familysearch.org/en/surname?surname=idelson"
+      },
+      {
+        "title": "Dictionary of American Family Names — Eidelson וכתיב קרוב",
+        "url": "https://www.familysearch.org/en/surname?surname=eidelson"
+      },
+      {
+        "title": "Dictionary of American Family Names — Edelson",
+        "url": "https://www.familysearch.org/en/surname?surname=edelson"
+      },
+      {
+        "title": "המכלול — אידלסון (פירוש חלופי, מקור משני)",
+        "url": "https://www.hamichlol.org.il/אידלסון"
+      },
+      {
+        "title": "Dictionary of American Family Names — Idell (תמיכה בכינוי בלבד)",
+        "url": "https://www.ancestry.com/last-name-meaning/idell"
+      },
+      {
+        "title": "המכון למוסיקה ישראלית — אברהם צבי אידלסון",
+        "url": "https://www.imi.org.il/authors/אברהם-צבי-אידלסון/"
+      },
+      {
+        "title": "הספרייה הלאומית — כתב היד הבה נגילה, אברהם צבי אידלסון",
+        "url": "https://www.nli.org.il/he/scores/NNL_MUSIC_AL990035729560205171/NLI"
       }
     ],
-    "linguisticOrigin": null,
-    "historicalCommunities": null,
+    "linguisticOrigin": "יידיש וגרמנית",
+    "historicalCommunities": "יהדות אשכנז",
     "geographicAssociation": null,
-    "alternateSpellings": [],
-    "metadataNote": "יש לאמת בהמשך את דף חבר הכנסת האישי ואת האטימולוגיה בנפרד; מקור כללי אינו אסמכתה לפירוש השם."
+    "alternateSpellings": [
+      "אידלזון",
+      "Idelsohn",
+      "Eidelson",
+      "Edelson"
+    ],
+    "metadataNote": "הערך הייעודי במילון תומך במקור הנשִי Eydl. המכלול מציע מקור פטרונימי מן הכינוי Idl ליהודה; ערך המילון Idell מאשר את הכינוי אך אינו מאמת את הפירוש החלופי של Idelson עצמו. אין להסיק מהשם לבדו איזה מקור חל על משפחה מסוימת. הכתיבים אידלזון ו־Idelsohn מתועדים אצל חוקר המוזיקה; Eidelson ו־Edelson מקבלים אותו פירוש מילוני, אך אינם מוכיחים קשר משפחתי."
   },
   {
     "id": "naftali",
@@ -4401,13 +4434,17 @@
       {
         "title": "חברי הכנסת הראשונה — רשימת חברים לפי סיעות (לזיהוי ולכהונה בלבד)",
         "url": "https://en.wikipedia.org/wiki/List_of_members_of_the_first_Knesset"
+      },
+      {
+        "title": "Dictionary of American Family Names — Idelson (פירוש מטרונימי חלופי להשערת התרגום)",
+        "url": "https://www.familysearch.org/en/surname?surname=idelson"
       }
     ],
     "linguisticOrigin": "עברית (בר־יהודה); השוואה אפשרית לשם פטרונימי ביידיש/גרמנית אידלסון — בבדיקה",
     "historicalCommunities": null,
     "geographicAssociation": null,
     "alternateSpellings": [],
-    "metadataNote": "השם הקודם אידלסון מתועד בארכיון; אין לקבוע ש'בר־יהודה' הוא תרגום אטימולוגי שלו ללא מקור ייעודי. נוסף מקור משני המפרש אידל כשם חיבה ליהודה וסון כבן; זו השערת התאמה אטימולוגית סבירה, לא אימות של מקור השם במחקר עצמאי או של כוונת האדם בבחירתו. סטטוס review."
+    "metadataNote": "השם הקודם אידלסון מתועד בארכיון; אין לקבוע ש'בר־יהודה' הוא תרגום אטימולוגי שלו ללא מקור ייעודי. נוסף מקור משני המפרש אידל כשם חיבה ליהודה וסון כבן; זו השערת התאמה אטימולוגית סבירה, לא אימות של מקור השם במחקר עצמאי או של כוונת האדם בבחירתו. סטטוס review. לעומת ההשערה הפטרונימית, ערך ייעודי של Dictionary of American Family Names לשם Idelson מציע מקור מטרונימי מן השם הנשי Eydl; לכן אין להציג את ההסבר הפטרונימי או את התרגום המכוון כעובדה."
   },
   {
     "id": "yellin-mor",
@@ -4701,5 +4738,35 @@
       "Salzmann"
     ],
     "metadataNote": "רשומה חדשה לשינוי שם משפחה של חבר הכנסת הראשונה. השינוי זלצמן → יהודה מתועד במקור פרלמנטרי ראשוני; תאריך ומניע השינוי אינם מאומתים. אין להסיק קשר לנישואיו או לשם פרטי ללא אסמכתה."
+  },
+  {
+    "id": "schneerson",
+    "name": "שניאורסון",
+    "latin": "Schneerson",
+    "status": "verified",
+    "meaning": "שם משפחה פטרונימי: בנו או צאצאו של שניאור, מן השם הפרטי שניאור והסיומת הגרמנית/יידית סון (Sohn), שמשמעה בן.",
+    "history": "מזוהה עם שושלת אדמו״רי חב״ד. לפי לוח היום יום ומחקר שושלת חב״ד, רבי מנחם מנדל שניאורסון, בעל הצמח צדק (1789–1866), נכדו של רבי שניאור זלמן מלאדי, נשא את השם לכבוד סבו.",
+    "sources": [
+      {
+        "title": "חב״ד — היום יום, ז׳ בניסן, שמות המשפחה של האדמו״רים (כולל הערה 4)",
+        "url": "https://www.chabad.org/therebbe/article_cdo/aid/3316115/jewish/7-Nissan.htm"
+      },
+      {
+        "title": "Maya Balakirsky Katz — The Visual Culture of Chabad, Cambridge University Press, לוח השושלת",
+        "url": "https://assets.cambridge.org/97805211/91630/frontmatter/9780521191630_frontmatter.pdf"
+      },
+      {
+        "title": "חב״ד — הצמח צדק, ביוגרפיה",
+        "url": "https://www.chabad.org/library/article_cdo/aid/109628/jewish/The-Tzemach-Tzedek.htm"
+      }
+    ],
+    "linguisticOrigin": "שם פרטי יהודי וסיומת יידית/גרמנית",
+    "historicalCommunities": "יהדות אשכנז; שושלת חב״ד",
+    "geographicAssociation": null,
+    "alternateSpellings": [
+      "שניאורסאהן",
+      "Schneersohn"
+    ],
+    "metadataNote": "הפירוש מבוסס על מבנה השם ועל תיעוד בחב״ד של בחירת השם על שם רבי שניאור זלמן. אין בכך הוכחה לקשר משפחתי עם האדמו״רים אצל כל נושא של שם המשפחה."
   }
 ]
