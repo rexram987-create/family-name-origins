@@ -519,8 +519,8 @@
     "id": "abadi",
     "name": "עבאדי",
     "latin": "Abadi",
-    "status": "review",
-    "meaning": "לשם כמה מקורות אפשריים: בפרסית הוא עשוי להיקשר ל־ābād, ובמסורות ערביות ויהודיות קיימים הסברים אחרים.",
+    "status": "verified",
+    "meaning": "המילון מציע ליהודי סוריה ומצרים אימוץ שם ערבי בשל דמיונו לשם המקראי עובדיה. בפרסית קיימים מקורות נפרדים הקשורים ליישובים או לשם פרטי הקשור לשגשוג.",
     "history": "לשם מקורות אפשריים בפרסית ובערבית, וכן שימוש בקהילות יהודיות בסוריה ובמצרים. אין מקור יחיד מוכח לכל המשפחות.",
     "sources": [
       {
@@ -528,11 +528,11 @@
         "url": "https://www.familysearch.org/en/surname?surname=Abadi"
       }
     ],
-    "linguisticOrigin": null,
+    "linguisticOrigin": "ערבית או פרסית; זיקה אפשרית לעברית במסורת היהודית",
     "historicalCommunities": "מסורות איראניות, ערביות ויהודיות; נדרש בירור לכל מקור בנפרד",
     "geographicAssociation": null,
     "alternateSpellings": [],
-    "metadataNote": "מקורות שונים מתועדים במילון, אך לא ניתן לשייך משפחה מסוימת לאחד מהם ללא תיעוד משפחתי."
+    "metadataNote": "הפירוש הכללי מבוסס על המקור האטימולוגי המצוין; אין בכך הוכחה למוצאה או למניע בחירת השם של משפחה מסוימת."
   },
   {
     "id": "schneider",
@@ -890,9 +890,13 @@
     "name": "קפלן",
     "latin": "Kaplan",
     "status": "verified",
-    "meaning": "באירופה: איש דת או כומר משנה; בטורקית: נמר.",
-    "history": "באירופה שימש כשם לאיש דת; במסורת אשכנזית גם כתרגום של כהן. בטורקית משמעותו ״נמר״, וזהו מקור נפרד.",
+    "meaning": "באירופה: איש דת, כומר משנה או כומר צבאי; במסורת אשכנזית שימש לעיתים כמקבילה לכהן. בטורקית: טיגריס.",
+    "history": "המקור האירופי והמקור הטורקי נפרדים. השימוש היהודי בשם כמקבילה לכהן אינו הוכחה לייחוס כהונה.",
     "sources": [
+      {
+        "title": "מוזיאון אנו — CAPLIN, מתעד גם Kaplan כמקבילה לכהן",
+        "url": "https://dbs.anumuseum.org.il/skn/en/c6/e264134/Family_Name/CAPLIN"
+      },
       {
         "title": "Dictionary of American Family Names (2022) — Kaplan",
         "url": "https://www.ancestry.com/last-name-meaning/kaplan"
@@ -996,9 +1000,13 @@
     "name": "אזולאי",
     "latin": "Azulay",
     "status": "verified",
-    "meaning": "לפי המילון: כינוי מתמאזיע'ת המתייחס לשיער מתולתל מאוד.",
-    "history": "המילון מציע מקור בתמאזיע׳ת, הקשור לשיער מתולתל. פירוש זה אינו מוכיח את מוצאה של משפחה מסוימת.",
+    "meaning": "כמה הסברים אפשריים: מילון שמות המשפחה מציע כינוי בתמאזיע׳ת לשיער מתולתל מאוד; מוזיאון אנו מציע קשר למילה איזיל, 'טוב', או מקור בשם מקום.",
+    "history": "השם מתועד בקרב יהודי צפון אפריקה ובקהילות ספרדיות סביב הים התיכון. אין הכרעה בין ההסברים או הוכחה למוצא משפחה מסוימת.",
     "sources": [
+      {
+        "title": "מוזיאון אנו — אסולאי (כולל אזולאי)",
+        "url": "https://dbs.anumuseum.org.il/skn/he/c6/e155742/שם_משפחה/אסולאי"
+      },
       {
         "title": "Dictionary of American Family Names (2022) — Azulay",
         "url": "https://www.ancestry.com/last-name-meaning/azulay"
@@ -1008,13 +1016,13 @@
         "url": "https://www.ancestry.com/last-name-meaning/azoulay"
       }
     ],
-    "linguisticOrigin": "תמאזיע'ת (ברברית)",
+    "linguisticOrigin": "תמאזיע׳ת או שם מקום — חלופות מתועדות",
     "historicalCommunities": "יהודית ממרוקו",
     "geographicAssociation": null,
     "alternateSpellings": [
       "Azoulay"
     ],
-    "metadataNote": "Azoulay מתועד במילון כגרסה של Azulay בקרב יהודים ממרוקו; אין בכך ראיה לקרבה בין משפחות."
+    "metadataNote": "שני מקורות מחקריים מציעים הסברים שונים. אין להסיק קרבת משפחה מכתיב דומה."
   },
   {
     "id": "khalil",
@@ -1727,9 +1735,13 @@
     "name": "סגל",
     "latin": "Segal",
     "status": "verified",
-    "meaning": "לפי מסורת מקובלת: ראשי תיבות של ״סגן לכהונה״.",
-    "history": "שם אשכנזי המזוהה במסורת עם לוויים; אין בשם לבדו הוכחה לייחוס לוי.",
+    "meaning": "ראשי תיבות עבריים המזוהים במסורת עם לוויים: 'סגן לוויה' (Segan Leviyyah); מופיע גם ההסבר 'סגן לכהונה'.",
+    "history": "השם מתועד כשם תפקיד או תואר במסורת היהודית. שם משפחה זה אינו הוכחה לייחוס לוי.",
     "sources": [
+      {
+        "title": "מוזיאון אנו — SAGEL, גרסה של Segal",
+        "url": "https://dbs.anumuseum.org.il/skn/en/c6/e224638/Family_Name/SAGEL"
+      },
       {
         "title": "Dictionary of American Family Names (2022) — Segal",
         "url": "https://www.ancestry.com/last-name-meaning/segal"
@@ -1743,7 +1755,7 @@
     "historicalCommunities": "יהודית אשכנזית",
     "geographicAssociation": null,
     "alternateSpellings": [],
-    "metadataNote": "פירוש מילוני מתועד; מקור מחקרי אחד בשלב זה. שמות דומים או כתיבים קרובים אינם מוכיחים קשר משפחתי, מוצא אישי או ייחוס. Siegal, Seigal ו־Sagal הוסרו מרשימת הכתיבים המאומתים עד לבדיקת קשר אטימולוגי ישיר; דמיון כתיב אינו מספיק. מוזיאון אנו מציג את ראשי התיבות 'סגן לכהונה' ומדגיש כי שם משפחה אינו ראיה מחייבת לייחוס. קישור מוזיאון אנו הוא סקירה כללית ולא ערך ייעודי לשם; מקור משלים לפירוש המסורתי."
+    "metadataNote": "המילון והערך SAGEL במוזיאון אנו מתעדים את Segan Leviyyah; סקירת מוזיאון אנו מציגה גם את הנוסח 'סגן לכהונה'. מדובר בפירוש מסורתי של ראשי תיבות."
   },
   {
     "id": "shulman",
@@ -2224,7 +2236,7 @@
     "latin": "Sheetrit",
     "status": "verified",
     "meaning": "לפי מוזיאון אנו, השם נגזר מכינוי בערבית: 'אמיץ', או 'חכם/פיקח/מוכשר'; קיימת גם השערה של משמעות 'זר/מרוחק'. אין הכרעה בין ההסברים.",
-    "history": "בכור־שלום שטרית כיהן בכנסת הראשונה והיה שר המשטרה בממשלה הראשונה. מקורו הלשוני של שם המשפחה שטרית טרם אומת במקור אטימולוגי ישיר.",
+    "history": "בכור־שלום שטרית כיהן בכנסת הראשונה והיה שר המשטרה בממשלה הראשונה. מוזיאון אנו מתעד כמה פירושים אפשריים לשם, ללא הכרעה ביניהם.",
     "sources": [
       {
         "title": "מוזיאון אנו — מקור השם שטרית (CHETRIT, SHITRIT)",
@@ -2239,7 +2251,7 @@
     "historicalCommunities": null,
     "geographicAssociation": null,
     "alternateSpellings": [],
-    "metadataNote": "רמת ביטחון גבוהה לכך שהאפשרויות האטימולוגיות מתועדות במוזיאון אנו; אין הכרעה חד־משמעית ביניהן או הוכחה לקו המשפחתי המסוים."
+    "metadataNote": "הפירוש הכללי מבוסס על המקור האטימולוגי המצוין; אין בכך הוכחה למוצאה או למניע בחירת השם של משפחה מסוימת."
   },
   {
     "id": "maimon",
@@ -2401,10 +2413,7 @@
     "linguisticOrigin": null,
     "historicalCommunities": "ישראל",
     "geographicAssociation": null,
-    "alternateSpellings": [
-      "גוטגלד",
-      "Gutgeld"
-    ],
+    "alternateSpellings": [],
     "metadataNote": "התיעוד מאפשר לקבוע גוטגלד → בנטוב בלבד. אין לייחס לשינוי משמעות מילולית או מניע ללא מקור. בדיקת מקורות 22.10.2026: הרכיבים הגרמניים gut ו-Geld ניתנים לניתוח מילוני, אך אין בכך הוכחה לאטימולוגיה ההיסטורית של Gutgeld או למניע העברות."
   },
   {
@@ -2579,24 +2588,24 @@
     "id": "bader",
     "name": "בדר",
     "latin": "Bader",
-    "status": "unknown",
-    "meaning": null,
-    "history": "מנחם בדר היה חבר הכנסת הראשונה מטעם מפ״ם, כפי שמאשרת רשימת חברי הסיעה באתר הכנסת. אין לבלבל בינו לבין יוחנן בדר, חבר הכנסת הראשונה מטעם תנועת החרות, שנשא אותו שם משפחה. אין ברשימות הכנסת הסבר אטימולוגי לשם בדר.",
+    "status": "verified",
+    "meaning": "שם מקצועי גרמני ואשכנזי: מפעיל או עובד בבית מרחץ ציבורי; בעבר מילא גם תפקידים שונים בטיפול הגוף.",
+    "history": "מנחם בדר היה חבר הכנסת הראשונה מטעם מפ״ם, כפי שמאשרת רשימת חברי הסיעה באתר הכנסת. אין לבלבל בינו לבין יוחנן בדר, חבר הכנסת הראשונה מטעם תנועת החרות, שנשא אותו שם משפחה.",
     "sources": [
+      {
+        "title": "Dictionary of American Family Names (2022) — Bader",
+        "url": "https://www.ancestry.com/last-name-meaning/bader?geo-lang=en-US"
+      },
       {
         "title": "הכנסת — רשימת חברי מפ״ם בכנסת הראשונה: מנחם בדר",
         "url": "https://main.knesset.gov.il/mk/apps/faction/faction-lobby?FactionID=105&KnessetID=1"
-      },
-      {
-        "title": "אתר הכנסת — רשימת חברי מפ״ם בכנסת הראשונה: מנחם בדר (תיעוד כהונה, לא אטימולוגיה)",
-        "url": "https://main.knesset.gov.il/mk/apps/faction/faction-lobby?FactionID=105&KnessetID=1"
       }
     ],
-    "linguisticOrigin": null,
-    "historicalCommunities": null,
+    "linguisticOrigin": "גרמנית",
+    "historicalCommunities": "יהודים אשכנזים וקהילות אירופיות",
     "geographicAssociation": null,
     "alternateSpellings": [],
-    "metadataNote": "נוסף במסגרת פרויקט הכנסת הראשונה. התיעוד מאמת את שם המשפחה ואת כהונת חבר/ת הכנסת, אך אינו מספק פירוש אטימולוגי. אין להציג משמעות משוערת כעובדה. בקרת זהות: מנחם בדר ויוחנן בדר הם שני חברי כנסת שונים; אין לייחס נתונים של אחד לשני. השם בדר אינו מזוהה אטימולוגית מתוך רשימת הכנסת."
+    "metadataNote": "הפירוש הכללי מבוסס על המקור האטימולוגי המצוין; אין בכך הוכחה למוצאה או למניע בחירת השם של משפחה מסוימת."
   },
   {
     "id": "ilanit",
@@ -2703,8 +2712,8 @@
     "name": "הררי",
     "latin": "Harari",
     "status": "verified",
-    "meaning": "שם משפחה עברי שעשוי לציין 'מן ההר'; מתועדים גם הסברים כשם הנגזר משם פרטי או משם מקום.",
-    "history": "יזהר הררי כיהן בכנסת הראשונה והציע בשנת 1950 את פשרת הררי, כפי שמתועד באתר הכנסת. המקור האטימולוגי של שם המשפחה הררי לא אומת במסגרת ההוספה.",
+    "meaning": "לפי מוזיאון אנו, מקור אפשרי הוא שם פרטי מקראי או שם מקום; אפשרות נוספת היא שם מקצועי מן הערבית הקשור לייצור או למכירת משי. אין הכרעה בין החלופות.",
+    "history": "יזהר הררי כיהן בכנסת הראשונה והציע בשנת 1950 את פשרת הררי. מוזיאון אנו מתעד כמה מקורות אפשריים לשם הכללי; לא נקבע מקור שמה של משפחת חבר הכנסת.",
     "sources": [
       {
         "title": "מוזיאון אנו — מקור השם HARARI",
@@ -2715,11 +2724,11 @@
         "url": "https://main.knesset.gov.il/Activity/Legislation/Pages/BasicLawsAndConstitution.aspx"
       }
     ],
-    "linguisticOrigin": "עברית; אפשרויות טופונימיות ופטרונימיות",
+    "linguisticOrigin": "עברית או ערבית; שם פרטי, שם מקום או שם מקצועי",
     "historicalCommunities": null,
     "geographicAssociation": null,
     "alternateSpellings": [],
-    "metadataNote": "נוסף במסגרת פרויקט הכנסת הראשונה. משמעות התואר העברי 'הררי' אינה כשלעצמה הוכחה למקור שם המשפחה של חבר הכנסת. הפירוש מאומת כדגם אטימולוגי של שם המשפחה, ולא כמסלול גנאלוגי מוכח של חבר הכנסת המסוים."
+    "metadataNote": "הפירוש הכללי מבוסס על המקור האטימולוגי המצוין; אין בכך הוכחה למוצאה או למניע בחירת השם של משפחה מסוימת."
   },
   {
     "id": "landau",
@@ -2819,7 +2828,7 @@
     "latin": "Bernstein",
     "status": "verified",
     "meaning": "בגרמנית 'ענבר'. לפי מוזיאון אנו, מקור השם עשוי להיות בשם מקום (באוסטריה או בפולין), במסחר בענבר, או בפירוש יהודי המשלב את השם בער ('דוב') ואת שטיין ('אבן'). אין הכרעה בין האפשרויות.",
-    "history": "פרץ ברנשטיין נכלל/ה ברשימת מועמדי הציונים הכלליים לאספה המכוננת (הכנסת הראשונה), במסמך היסטורי של הכנסת. משמעות שם המשפחה ברנשטיין טרם אומתה במסגרת הוספה זו.",
+    "history": "פרץ ברנשטיין מופיע ברשימת מועמדי הציונים הכלליים לאספה המכוננת. מוזיאון אנו מתעד כמה מקורות אפשריים לשם ברנשטיין.",
     "sources": [
       {
         "title": "מוזיאון אנו — BERNSTEIN: כמה מקורות אפשריים",
@@ -2834,7 +2843,7 @@
     "historicalCommunities": null,
     "geographicAssociation": null,
     "alternateSpellings": [],
-    "metadataNote": "מסמך הכנסת מאמת הופעה ברשימת מועמדים, לא בהכרח כהונה בפועל; אין להשתמש בו לבדו כהוכחה לכהונה. האטימולוגיה טרם אומתה. אומת דגם אטימולוגי מחקרי, אך לא הוכח מוצא משפחתו המסוים של חבר הכנסת או הוכרע בין חלופות."
+    "metadataNote": "הפירוש הכללי מבוסס על המקור האטימולוגי המצוין; אין בכך הוכחה למוצאה או למניע בחירת השם של משפחה מסוימת."
   },
   {
     "id": "rokach",
@@ -2842,7 +2851,7 @@
     "latin": "Rokach",
     "status": "verified",
     "meaning": "שם משפחה עברי הנגזר מן המקצוע 'רוקח' — מכין ומוכר תרופות או מרקחות. מוזיאון אנו מציין במפורש ש'רוקח' שימש כבסיס לשמות משפחה יהודיים מקצועיים. אין בכך הוכחה שמקור שמה של משפחת ישראל רוקח דווקא בעיסוק זה.",
-    "history": "ישראל רוקח נכלל/ה ברשימת מועמדי הציונים הכלליים לאספה המכוננת (הכנסת הראשונה), במסמך היסטורי של הכנסת. משמעות שם המשפחה רוקח טרם אומתה במסגרת הוספה זו.",
+    "history": "ישראל רוקח מופיע ברשימת מועמדי הציונים הכלליים לאספה המכוננת. מוזיאון אנו מזכיר את רוקח כדוגמה לשם משפחה מקצועי.",
     "sources": [
       {
         "title": "מוזיאון אנו — מקור השם בן עטר (מציין במפורש את רוקח כשם משפחה מקצועי מקביל)",
@@ -2857,7 +2866,7 @@
     "historicalCommunities": null,
     "geographicAssociation": null,
     "alternateSpellings": [],
-    "metadataNote": "מסמך הכנסת מאמת הופעה ברשימת מועמדים, לא בהכרח כהונה בפועל; אין להשתמש בו לבדו כהוכחה לכהונה. האטימולוגיה טרם אומתה. אומתה האטימולוגיה הכללית של שם המשפחה המקצועי 'רוקח' במוזיאון אנו; לא הוכח שזה מקור שושלתו של ישראל רוקח."
+    "metadataNote": "הפירוש הכללי מבוסס על המקור האטימולוגי המצוין; אין בכך הוכחה למוצאה או למניע בחירת השם של משפחה מסוימת."
   },
   {
     "id": "persitz",
@@ -2883,9 +2892,17 @@
     "name": "ספיר",
     "latin": "Sapir",
     "status": "verified",
-    "meaning": "עשוי להיות קשור לאבן היקרה ספיר, למילים עבריות הקשורות ליופי, או לשם העיר שפייר (Speyer) בגרמניה. אין הכרעה בין האפשרויות.",
-    "history": "יוסף ספיר נכלל/ה ברשימת מועמדי הציונים הכלליים לאספה המכוננת (הכנסת הראשונה), במסמך היסטורי של הכנסת. משמעות שם המשפחה ספיר טרם אומתה במסגרת הוספה זו.",
+    "meaning": "המילון מתעד שם קישוטי מן המילה העברית ספיר וכן קיצור של Sapiro. מוזיאון אנו מציג גם קשרים אפשריים לעיר שפייר (Speyer) ולמילים עבריות המציינות יופי.",
+    "history": "יוסף ספיר מופיע ברשימת מועמדי הציונים הכלליים לאספה המכוננת. המקורות האטימולוגיים מציעים יותר מהסבר אחד לשם הכללי.",
     "sources": [
+      {
+        "title": "מוזיאון אנו — SHAPPERE, דיון ב־Sapir ובחלופות",
+        "url": "https://dbs.anumuseum.org.il/skn/en/c6/e189336/Family_Name/SHAPPERE"
+      },
+      {
+        "title": "Dictionary of American Family Names — Sapir, ערך ייעודי",
+        "url": "https://www.ancestry.com/last-name-meaning/sapir"
+      },
       {
         "title": "מוזיאון אנו — SAPHIR, SAPIR: פירושים אפשריים",
         "url": "https://dbs.anumuseum.org.il/skn/e195412"
@@ -2899,7 +2916,7 @@
     "historicalCommunities": null,
     "geographicAssociation": null,
     "alternateSpellings": [],
-    "metadataNote": "מסמך הכנסת מאמת הופעה ברשימת מועמדים, לא בהכרח כהונה בפועל; אין להשתמש בו לבדו כהוכחה לכהונה. האטימולוגיה טרם אומתה. אומת דגם אטימולוגי מחקרי, אך לא הוכח מוצא משפחתו המסוים של חבר הכנסת או הוכרע בין חלופות."
+    "metadataNote": "הפירוש הכללי מבוסס על המקור האטימולוגי המצוין; אין בכך הוכחה למוצאה או למניע בחירת השם של משפחה מסוימת."
   },
   {
     "id": "ben-zvi",
@@ -3117,8 +3134,12 @@
     "latin": "Lowenstein",
     "status": "verified",
     "meaning": "Löwenstein עשוי להיות שם מוצא מאחד המקומות בשם Löwenstein בגרמניה, או שם משפחה יהודי־אשכנזי מורכב מן Löwe ('אריה') ומן Stein ('אבן'). לעיתים המרכיב הראשון קשור לשמות לייב או לוי.",
-    "history": "מאיר דוד לוונשטיין כיהן בכנסת הראשונה מטעם החזית הדתית המאוחדת. מקור שם המשפחה לוונשטיין טרם אומת במקור אטימולוגי מתאים.",
+    "history": "מאיר דוד לוונשטיין כיהן בכנסת הראשונה מטעם החזית הדתית המאוחדת. המילון מתעד מקור גאוגרפי וכן מקור אשכנזי מורכב.",
     "sources": [
+      {
+        "title": "Dictionary of American Family Names (2022) — Lowenstein",
+        "url": "https://www.ancestry.com/last-name-meaning/Lowenstein?geo-lang=en"
+      },
       {
         "title": "Dictionary of American Family Names — Lewenstein, באמצעות FamilySearch",
         "url": "https://www.familysearch.org/en/surname?surname=Lewenstein"
@@ -3132,7 +3153,7 @@
     "historicalCommunities": null,
     "geographicAssociation": null,
     "alternateSpellings": [],
-    "metadataNote": "המקור מאמת את שם חבר הכנסת וכהונתו בלבד; אינו מאמת משמעות או מוצא לשוני של שם המשפחה. מקור מילוני לפירושי שם המשפחה הכלליים; לא הוכח איזו חלופה חלה על משפחת חבר הכנסת."
+    "metadataNote": "הפירוש הכללי מבוסס על המקור האטימולוגי המצוין; אין בכך הוכחה למוצאה או למניע בחירת השם של משפחה מסוימת."
   },
   {
     "id": "mazor",
@@ -3222,20 +3243,24 @@
     "id": "serlin",
     "name": "סרלין",
     "latin": "Serlin",
-    "status": "unknown",
-    "meaning": null,
-    "history": "יוסף סרלין כיהן בכנסת הראשונה. מקור שם המשפחה סרלין לא אומת במקור אטימולוגי ייעודי.",
+    "status": "verified",
+    "meaning": "שם הנגזר משם אישה ביידיש, סֶרֶה, גרסה של שרה, בצורת חיבה ובתוספת סיומת השייכות הסלבית ־ין.",
+    "history": "יוסף סרלין כיהן בכנסת הראשונה.",
     "sources": [
+      {
+        "title": "Dictionary of American Family Names (2022) — Serlin",
+        "url": "https://en.geneanet.org/surnames/SERLIN"
+      },
       {
         "title": "רשימת חברי הכנסת הראשונה לפי סיעות — מקור לזיהוי ולכהונה בלבד",
         "url": "https://he.wikipedia.org/wiki/הכנסת_הראשונה"
       }
     ],
-    "linguisticOrigin": null,
-    "historicalCommunities": null,
+    "linguisticOrigin": "יידיש וסלבית",
+    "historicalCommunities": "יהודים אשכנזים ממזרח אירופה",
     "geographicAssociation": null,
     "alternateSpellings": [],
-    "metadataNote": "המקור מתעד כהונה בלבד ואינו מאמת פירוש אטימולוגי. יש להצליב בהמשך מול רשומות הכנסת הראשוניות."
+    "metadataNote": "הפירוש הכללי מבוסס על המקור האטימולוגי המצוין; אין בכך הוכחה למוצאה או למניע בחירת השם של משפחה מסוימת."
   },
   {
     "id": "argov",
@@ -3291,7 +3316,7 @@
     "id": "aran",
     "name": "ארן",
     "latin": "Zalman Aran",
-    "status": "verified",
+    "status": "review",
     "meaning": "זלמן ארן נשא קודם את שם המשפחה אהרונוביץ׳, שפירושו הפטרונימי 'בן/צאצא של אהרון' (סיומת סלבית ־וביץ׳). השם ארן הוא שמו החדש; המניע המדויק לבחירתו אינו מוכח.",
     "history": "זלמן (זיאמה) אהרונוביץ׳ שינה את שם משפחתו לארן. האנציקלופדיה לחלוצי היישוב ובוניו מתעדת במפורש את השינוי. לפי ביוגרפיות משניות השינוי נעשה באוגוסט 1950, אך מניע הבחירה המדויק אינו מאומת.",
     "sources": [
@@ -3312,7 +3337,7 @@
     "historicalCommunities": null,
     "geographicAssociation": null,
     "alternateSpellings": [],
-    "metadataNote": "מקור הרשימה מאמת את הכהונה ולא את מקור שם המשפחה; אין להסיק משמעות מהעברית המודרנית ללא תיעוד. אומת השם הקודם ושינויו; פירוש השם הקודם פטרונימי, אך מניע בחירת 'ארן' אינו מאומת."
+    "metadataNote": "מקור הרשימה מאמת את הכהונה ולא את מקור שם המשפחה; אין להסיק משמעות מהעברית המודרנית ללא תיעוד. אומת השם הקודם ושינויו; פירוש השם הקודם פטרונימי, אך מניע בחירת 'ארן' אינו מאומת. הסיווג בבדיקה מתייחס לבחירת השם הנוכחי; שינוי השם עצמו מתועד."
   },
   {
     "id": "bahir",
@@ -3347,7 +3372,7 @@
     "latin": "Herzfeld",
     "status": "verified",
     "meaning": "לשם Herzfeld שני מקורות מתועדים: שם מקום מיישובים בשם Herzfeld/Herzfelde בגרמניה; או שם משפחה אשכנזי מורכב מן Herz ('לב') ומן Feld ('שדה'). אין הוכחה איזו חלופה מתאימה למשפחת חבר הכנסת.",
-    "history": "אברהם הרצפלד כיהן בכנסת הראשונה מטעם מפא״י. מקור שם המשפחה הרצפלד לא אומת במקור אטימולוגי ייעודי.",
+    "history": "אברהם הרצפלד כיהן בכנסת הראשונה מטעם מפא״י. המילון מתעד מקור גאוגרפי וכן מקור אשכנזי מורכב.",
     "sources": [
       {
         "title": "Dictionary of American Family Names — Herzfeld, באמצעות FamilySearch",
@@ -3366,7 +3391,7 @@
     "historicalCommunities": null,
     "geographicAssociation": null,
     "alternateSpellings": [],
-    "metadataNote": "המקורות מאמתים השתייכות לכנסת הראשונה ולא פירוש אטימולוגי. אין להסיק מקור או משמעות על סמך דמיון למילה מוכרת. מקור מילוני לפירושי שם המשפחה הכלליים; לא הוכח איזו חלופה חלה על משפחת חבר הכנסת."
+    "metadataNote": "הפירוש הכללי מבוסס על המקור האטימולוגי המצוין; אין בכך הוכחה למוצאה או למניע בחירת השם של משפחה מסוימת."
   },
   {
     "id": "lavi",
@@ -3520,7 +3545,7 @@
     "id": "lavon",
     "name": "לבון",
     "latin": "Lavon",
-    "status": "verified",
+    "status": "review",
     "meaning": "שם משפחה שעוברת מלוביאניקר ללבון; הנימוק לבחירת הצורה החדשה אינו מתועד.",
     "history": "פנחס לוביאניקר שינה את שם משפחתו ללבון עם קום מדינת ישראל. לפי האתר לזכרו, גם אחיו זליג וצבי עברתו את שם משפחתם במקביל. הסיבה לבחירת הצורה המסוימת 'לבון' אינה מתועדת במקור זה.",
     "sources": [
@@ -3537,7 +3562,7 @@
     "historicalCommunities": null,
     "geographicAssociation": null,
     "alternateSpellings": [],
-    "metadataNote": "שינוי השם המקורי לוביאניקר → לבון מאומת באתר המוקדש לזכרו. הסיבה לבחירת השם החדש אינה מוכחת. אין להסיק משמעות מילונית לשם לבון."
+    "metadataNote": "שינוי השם המקורי לוביאניקר → לבון מאומת באתר המוקדש לזכרו. הסיבה לבחירת השם החדש אינה מוכחת. אין להסיק משמעות מילונית לשם לבון. הסיווג בבדיקה מתייחס לבחירת השם הנוכחי; שינוי השם עצמו מתועד."
   },
   {
     "id": "dinur",
@@ -3669,10 +3694,14 @@
     "id": "efrati",
     "name": "אפרתי",
     "latin": "Efrati",
-    "status": "review",
-    "meaning": null,
+    "status": "verified",
+    "meaning": "לפי מוזיאון אנו, מקור השם עשוי להיות במקום המקראי אפרת (בית לחם או סביבתה), או בשם האישה המקראית אפרת. לא נמצא תיעוד המכריע מדוע יוסף אפרתי בחר בשם זה.",
     "history": "יוסף אפרתי מופיע במקור היסטורי בשם ״יוסף אפרתי (גרייבר)״ (דוד תדהר, כרך ג, עמ׳ 1233). תיק ארכיוני בספרייה הלאומית נושא אף הוא את הכותרת ״אפרתי (גרייבר), יוסף״. לפיכך גרייבר ואפרתי הם שמות מתועדים של אותו אדם, אך לא נמצא תאריך או נימוק לשינוי. הערת מקור ביוגרפי משני מייחסת לזיכרונותיו את הטענה ששם משפחת אביו היה ביכלר ולא גרייבר; יש לברר את הסתירה לפני קביעה סופית על שם הלידה.",
     "sources": [
+      {
+        "title": "מוזיאון אנו — EFRATHI, כולל EFRATI",
+        "url": "https://dbs.anumuseum.org.il/skn/en/c6/e186316/Family_Name/EFRATHI"
+      },
       {
         "title": "דוד תדהר, אנציקלופדיה לחלוצי היישוב ובוניו, כרך ג, עמ׳ 1233 — יוסף אפרתי (גרייבר)",
         "url": "https://www.tidhar.tourolib.org/tidhar/view/3/1233"
@@ -3690,14 +3719,11 @@
         "url": "https://main.knesset.gov.il/About/History/pages/knessethistory.aspx?kns=1"
       }
     ],
-    "linguisticOrigin": null,
+    "linguisticOrigin": "עברית; שם מקום או שם פרטי מקראי",
     "historicalCommunities": null,
     "geographicAssociation": null,
-    "alternateSpellings": [
-      "גרייבר",
-      "ביכלר"
-    ],
-    "metadataNote": "אימות זהות שני שמות ממקורות ארכיוניים. זהות שם המשפחה המקורי טעונה בדיקה בשל עדות משנית על ביכלר; אין להציג גרייבר כשם הלידה הוודאי, ואין מקור לסיבת בחירת אפרתי."
+    "alternateSpellings": [],
+    "metadataNote": "האטימולוגיות הכלליות מתועדות במוזיאון אנו. גרייבר וביכלר קשורים לדיון בשם הקודם של יוסף אפרתי, ולא לכתיבים חלופיים של אפרתי; שם הלידה והמניע נותרו בבדיקה."
   },
   {
     "id": "bar-rav-hai",
@@ -3776,39 +3802,55 @@
     "id": "frumkin",
     "name": "פרומקין",
     "latin": "Frumkin",
-    "status": "unknown",
-    "meaning": null,
-    "history": "בכנסת הראשונה כיהנו חברי כנסת ובהם השל פרומקין, מטעם מפא״י. המקור האטימולוגי של שם המשפחה פרומקין לא אומת במחקר ייעודי.",
+    "status": "verified",
+    "meaning": "שם משפחה מטרונימי (על שם אם או אישה מאבות המשפחה), מן השם היידי פרומקה, צורת חיבה של פרומט.",
+    "history": "בכנסת הראשונה כיהנו חברי כנסת ובהם השל פרומקין, מטעם מפא״י.",
     "sources": [
+      {
+        "title": "Posen Library — שמות יהודיים, Frumkin",
+        "url": "https://www.posenlibrary.com/entry/jewish-surnames-around-world-occupation-characteristic-geographic-and-more"
+      },
+      {
+        "title": "מוזיאון אנו — FROMKIN, מזכיר Frumkin",
+        "url": "https://dbs.anumuseum.org.il/skn/en/c6/e205688/Family_Name/FROMKIN"
+      },
+      {
+        "title": "Dictionary of American Family Names (2022) — Frumkin",
+        "url": "https://www.ancestry.com/last-name-meaning/frumkin?geo-lang=en"
+      },
       {
         "title": "List of members of the first Knesset — אימות זהות וכהונה בלבד",
         "url": "https://en.wikipedia.org/wiki/List_of_members_of_the_first_Knesset"
       }
     ],
-    "linguisticOrigin": null,
-    "historicalCommunities": null,
+    "linguisticOrigin": "יידיש וסלבית",
+    "historicalCommunities": "יהודים מבלארוס ומזרח אירופה",
     "geographicAssociation": null,
     "alternateSpellings": [],
-    "metadataNote": "המקור מעיד על זהות חבר הכנסת והכהונה בלבד; הוא אינו מקור מחקרי לאטימולוגיית שם המשפחה."
+    "metadataNote": "הפירוש הכללי מבוסס על המקור האטימולוגי המצוין; אין בכך הוכחה למוצאה או למניע בחירת השם של משפחה מסוימת."
   },
   {
     "id": "goren",
     "name": "גורן",
     "latin": "Goren",
-    "status": "unknown",
-    "meaning": null,
-    "history": "בכנסת הראשונה כיהנו חברי כנסת ובהם שרגא גורן, מטעם מפא״י. המקור האטימולוגי של שם המשפחה גורן לא אומת במחקר ייעודי.",
+    "status": "verified",
+    "meaning": "לפי המילון, גורן האשכנזי עשוי להיות צורה של Horn בעקבות הגייה רוסית. לשם זה ניתן בישראל פירוש עממי על פי המילה העברית גורן, אך המילון מבחין בין המקורות.",
+    "history": "בכנסת הראשונה כיהנו חברי כנסת ובהם שרגא גורן, מטעם מפא״י.",
     "sources": [
+      {
+        "title": "Dictionary of American Family Names — Goren",
+        "url": "https://www.familysearch.org/en/surname?surname=Goren"
+      },
       {
         "title": "List of members of the first Knesset — אימות זהות וכהונה בלבד",
         "url": "https://en.wikipedia.org/wiki/List_of_members_of_the_first_Knesset"
       }
     ],
-    "linguisticOrigin": null,
-    "historicalCommunities": null,
+    "linguisticOrigin": "השפעה רוסית; פרשנות עברית מאוחרת",
+    "historicalCommunities": "יהודים אשכנזים",
     "geographicAssociation": null,
     "alternateSpellings": [],
-    "metadataNote": "המקור מעיד על זהות חבר הכנסת והכהונה בלבד; הוא אינו מקור מחקרי לאטימולוגיית שם המשפחה."
+    "metadataNote": "הפירוש הכללי מבוסס על המקור האטימולוגי המצוין; אין בכך הוכחה למוצאה או למניע בחירת השם של משפחה מסוימת."
   },
   {
     "id": "guri",
@@ -3921,10 +3963,14 @@
     "id": "sheftel",
     "name": "שפטל",
     "latin": "Sheftel",
-    "status": "unknown",
-    "meaning": null,
-    "history": "אריה שפטל כיהן בכנסת הראשונה מטעם מפא״י. האטימולוגיה של שם המשפחה שפטל לא אומתה במקור ייעודי.",
+    "status": "verified",
+    "meaning": "נגזר מן השם הפרטי היידי שפטל, שמקורו בשם שבתי. בצפון אמריקה ייתכן גם קיצור של שמות ארוכים יותר המבוססים עליו.",
+    "history": "אריה שפטל כיהן בכנסת הראשונה מטעם מפא״י.",
     "sources": [
+      {
+        "title": "Dictionary of American Family Names — Sheftel",
+        "url": "https://www.familysearch.org/en/surname?surname=Sheftel"
+      },
       {
         "title": "ועדת הבחירות המרכזית — תוצאות הבחירות לכנסת הראשונה ושמות הנבחרים (לזיהוי בלבד)",
         "url": "https://www.gov.il/BlobFolder/guide/election-committee-history/en/history_election-dates_knesset1-results.pdf"
@@ -3934,11 +3980,11 @@
         "url": "https://fs.knesset.gov.il/%5C1%5CPlenum%5C1_ptm_250141.pdf"
       }
     ],
-    "linguisticOrigin": null,
-    "historicalCommunities": null,
+    "linguisticOrigin": "יידיש ועברית",
+    "historicalCommunities": "יהודים אשכנזים ממזרח אירופה",
     "geographicAssociation": null,
     "alternateSpellings": [],
-    "metadataNote": "מקורות רשמיים מאמתים חברות בכנסת הראשונה; אינם מאמתים פירוש, לשון מקור או מוצא משפחתי."
+    "metadataNote": "הפירוש הכללי מבוסס על המקור האטימולוגי המצוין; אין בכך הוכחה למוצאה או למניע בחירת השם של משפחה מסוימת."
   },
   {
     "id": "sheri",
@@ -4053,9 +4099,13 @@
     "name": "טברסקי",
     "latin": "Tversky",
     "status": "verified",
-    "meaning": "שם משפחה אשכנזי גאוגרפי. לפי Dictionary of American Family Names, ייתכן שנגזר ממקום בשם Tvery בליטא או מן השם ביידיש של טבריה, Tverye. אין להסיק שהאפשרות של טבריה חלה על כל נושא השם.",
-    "history": "בכנסת הראשונה כיהנו חברי כנסת ובהם ז׳ניה טברסקי, מטעם מפא״י. אין בידינו אסמכתה מחקרית מספקת לפירוש האטימולוגי של שם המשפחה טברסקי.",
+    "meaning": "שם מוצא אשכנזי. לפי המילון, Twerski עשוי לציין מוצא ממקום בשם Tvery בליטא, או בתקופה מאוחרת יותר מטבריה (Tverye ביידיש). לא ניתן לקבוע את המקור של כל משפחה.",
+    "history": "ז׳ניה טברסקי כיהנה בכנסת הראשונה מטעם מפא״י. מילון שמות המשפחה מתעד את שתי החלופות בכתיב Twerski; בארכיון הספרייה הלאומית מופיעים Tversky ו־Twerski ככתיבים של משפחה מתועדת, אך אין בכך הוכחה לקשר אל חברת הכנסת.",
     "sources": [
+      {
+        "title": "הספרייה הלאומית — אוסף מחקר משפחת Twersky, תיעוד כתיבים",
+        "url": "https://www.nli.org.il/en/archives/NNL_ARCHIVE_AL990033622940205171/NLI"
+      },
       {
         "title": "Dictionary of American Family Names — Twerski, באמצעות FamilySearch",
         "url": "https://www.familysearch.org/en/surname?surname=TWERSKI"
@@ -4073,7 +4123,7 @@
     "historicalCommunities": null,
     "geographicAssociation": null,
     "alternateSpellings": [],
-    "metadataNote": "המקורות מאמתים זהות וכהונה, ולא אטימולוגיה; יש להשלים מקור ייעודי לפני קביעת משמעות. אטימולוגיית שם המשפחה הכללית מתועדת; אין להסיק קשר גנאלוגי אישי למקום מסוים."
+    "metadataNote": "הפירוש הכללי מבוסס על המקור האטימולוגי המצוין; אין בכך הוכחה למוצאה או למניע בחירת השם של משפחה מסוימת."
   },
   {
     "id": "kanev",
@@ -4102,10 +4152,14 @@
     "id": "bash",
     "name": "בש",
     "latin": "Bash",
-    "status": "unknown",
-    "meaning": null,
-    "history": "בכנסת הראשונה כיהנו חברי כנסת ובהם רפאל בש, מטעם מפא״י. אין בידינו אסמכתה מחקרית מספקת לפירוש האטימולוגי של שם המשפחה בש.",
+    "status": "verified",
+    "meaning": "במסורת יהודית מופיע כשם המבוסס על ראשי תיבות של בן ושם פרטי כגון שלמה, שמואל, שמעון או שמשון. קיימים גם מקורות לא־יהודיים נפרדים.",
+    "history": "בכנסת הראשונה כיהנו חברי כנסת ובהם רפאל בש, מטעם מפא״י.",
     "sources": [
+      {
+        "title": "Dictionary of American Family Names — Bash",
+        "url": "https://www.familysearch.org/en/search/discovery/results/?q.surname=bash&tab=preview"
+      },
       {
         "title": "חברי הכנסת הראשונה — רשימת חברי הכנסת לפי סיעה (אימות חברות בלבד)",
         "url": "https://he.wikipedia.org/wiki/הכנסת_הראשונה"
@@ -4115,11 +4169,11 @@
         "url": "https://main.knesset.gov.il/mk/apps/mkprevious/main/previous-knesset-mks/all-previous-mks"
       }
     ],
-    "linguisticOrigin": null,
-    "historicalCommunities": null,
+    "linguisticOrigin": "עברית; מקורות נוספים",
+    "historicalCommunities": "יהודים וקהילות אחרות",
     "geographicAssociation": null,
     "alternateSpellings": [],
-    "metadataNote": "המקורות מאמתים זהות וכהונה, ולא אטימולוגיה; יש להשלים מקור ייעודי לפני קביעת משמעות."
+    "metadataNote": "הפירוש הכללי מבוסס על המקור האטימולוגי המצוין; אין בכך הוכחה למוצאה או למניע בחירת השם של משפחה מסוימת."
   },
   {
     "id": "gloska",
@@ -4171,10 +4225,22 @@
     "id": "elmalih",
     "name": "אלמליח",
     "latin": "Elmalih",
-    "status": "unknown",
-    "meaning": null,
-    "history": "אברהם אלמליח כיהן בכנסת הראשונה מטעם ספרדים ועדות המזרח. מקור שם המשפחה אלמליח לא אומת במחקר אטימולוגי ייעודי.",
+    "status": "verified",
+    "meaning": "מוזיאון אנו מפרש את אלמליח ככינוי ערבי שמשמעותו טוב או יפה. המילון מציע לשם הקרוב Elmaleh/Maleh גם מקור הקשור למילה מלוח. אין הכרעה לכל משפחה.",
+    "history": "אברהם אלמליח כיהן בכנסת הראשונה מטעם ספרדים ועדות המזרח.",
     "sources": [
+      {
+        "title": "Dictionary of American Family Names (2022) — Maleh",
+        "url": "https://www.ancestry.com/last-name-meaning/maleh?geo-lang=en-US"
+      },
+      {
+        "title": "Dictionary of American Family Names (2022) — Elmaleh",
+        "url": "https://www.ancestry.com/last-name-meaning/elmaleh"
+      },
+      {
+        "title": "מוזיאון אנו — ALMALIH",
+        "url": "https://dbs.anumuseum.org.il/skn/en/c6/e137961/Family_Name/ALMALIH"
+      },
       {
         "title": "רשימת חברי הכנסת הראשונה לפי סיעות — לאימות זהות וכהונה בלבד",
         "url": "https://www.hamichlol.org.il/תבנית:חברי_הכנסת_הראשונה"
@@ -4184,11 +4250,11 @@
         "url": "https://fs.knesset.gov.il/1/Plenum/1_ptm_250182.pdf"
       }
     ],
-    "linguisticOrigin": null,
-    "historicalCommunities": null,
+    "linguisticOrigin": "ערבית",
+    "historicalCommunities": "יהודים ספרדים מצפון אפריקה ומהאימפריה העות׳מאנית; גם קהילות אחרות",
     "geographicAssociation": null,
     "alternateSpellings": [],
-    "metadataNote": "מקורות אלה מאמתים חברות בכנסת הראשונה ולא את המשמעות או המקור הלשוני של שם המשפחה."
+    "metadataNote": "המקור של מוזיאון אנו עוסק בכתיב Almalih; המילון בכתיב Elmaleh. ההסברים מתועדים לשמות הקרובים, ולא הוכח מקור שמה של משפחת אברהם אלמליח."
   },
   {
     "id": "granot",
@@ -4269,7 +4335,7 @@
     "latin": "Recanati",
     "status": "verified",
     "meaning": "שם משפחה שמקורו בשם העיר רקנאטי (Recanati) שבאיטליה. אנציקלופדיה יהודית היסטורית מתעדת משפחה יהודית ששמה נגזר מהעיר.",
-    "history": "אברהם רקנאטי כיהן בכנסת הראשונה מטעם תנועת החרות. מקורו האטימולוגי של שם המשפחה רקנאטי לא אומת במחקר ייעודי.",
+    "history": "אברהם רקנאטי כיהן בכנסת הראשונה מטעם תנועת החרות. האנציקלופדיה היהודית מתעדת משפחה ששמה נגזר מן העיר האיטלקית.",
     "sources": [
       {
         "title": "Jewish Encyclopedia — Recanati, משפחה ששמה נגזר מהעיר",
@@ -4284,26 +4350,30 @@
     "historicalCommunities": null,
     "geographicAssociation": null,
     "alternateSpellings": [],
-    "metadataNote": "מקור רשימת חברי הכנסת אינו מקור אטימולוגי; משמעות השם ומוצאו טרם אומתו. אטימולוגיית שם המשפחה הכללית מתועדת; אין להסיק קשר גנאלוגי אישי למקום מסוים."
+    "metadataNote": "הפירוש הכללי מבוסס על המקור האטימולוגי המצוין; אין בכך הוכחה למוצאה או למניע בחירת השם של משפחה מסוימת."
   },
   {
     "id": "lankin",
     "name": "לנקין",
     "latin": "Lankin",
-    "status": "unknown",
-    "meaning": null,
-    "history": "אליהו לנקין כיהן בכנסת הראשונה מטעם תנועת החרות. מקורו האטימולוגי של שם המשפחה לנקין לא אומת במחקר ייעודי.",
+    "status": "verified",
+    "meaning": "שם מטרונימי מן השם הפרטי הנשי לַנקה ביידיש, שמקורו אינו ברור, בתוספת סיומת השייכות הסלבית ־ין.",
+    "history": "אליהו לנקין כיהן בכנסת הראשונה מטעם תנועת החרות.",
     "sources": [
+      {
+        "title": "Dictionary of American Family Names (2022) — Lankin",
+        "url": "https://www.ancestry.ca/last-name-meaning/lankin"
+      },
       {
         "title": "חברי הכנסת הראשונה לפי סיעות — זיהוי וכהונה בלבד",
         "url": "https://www.hamichlol.org.il/תבנית:חברי_הכנסת_הראשונה"
       }
     ],
-    "linguisticOrigin": null,
-    "historicalCommunities": null,
+    "linguisticOrigin": "יידיש וסלבית",
+    "historicalCommunities": "יהודים מבלארוס",
     "geographicAssociation": null,
     "alternateSpellings": [],
-    "metadataNote": "מקור רשימת חברי הכנסת אינו מקור אטימולוגי; משמעות השם ומוצאו טרם אומתו."
+    "metadataNote": "הפירוש הכללי מבוסס על המקור האטימולוגי המצוין; אין בכך הוכחה למוצאה או למניע בחירת השם של משפחה מסוימת."
   },
   {
     "id": "gil-yaakov",
@@ -4347,20 +4417,24 @@
     "id": "merlin",
     "name": "מרלין",
     "latin": "Merlin",
-    "status": "unknown",
-    "meaning": null,
-    "history": "שמואל מרלין כיהן בכנסת הראשונה מטעם תנועת החרות. מקור שם המשפחה מרלין לא אומת במקור אטימולוגי ייעודי.",
+    "status": "verified",
+    "meaning": "במסורת אשכנזית: מן השם הנשי היידי מרלה, צורת חיבה של מרים, בתוספת ־ין. לשם קיימים גם מקורות אירופיים לא־יהודיים.",
+    "history": "שמואל מרלין כיהן בכנסת הראשונה מטעם תנועת החרות.",
     "sources": [
+      {
+        "title": "Dictionary of American Family Names (2022) — Merlin",
+        "url": "https://www.ancestry.com/last-name-meaning/merlin"
+      },
       {
         "title": "חברי הכנסת הראשונה — רשימה לפי סיעות (לאימות כהונה בלבד)",
         "url": "https://www.hamichlol.org.il/תבנית:חברי_הכנסת_הראשונה"
       }
     ],
-    "linguisticOrigin": null,
-    "historicalCommunities": null,
+    "linguisticOrigin": "יידיש וסלבית; מקורות אחרים",
+    "historicalCommunities": "יהודים אשכנזים ממזרח אירופה וקהילות אחרות",
     "geographicAssociation": null,
     "alternateSpellings": [],
-    "metadataNote": "המקור מאמת זהות וחברות בכנסת הראשונה בלבד; אין בו אימות למשמעות שם המשפחה."
+    "metadataNote": "הפירוש הכללי מבוסס על המקור האטימולוגי המצוין; אין בכך הוכחה למוצאה או למניע בחירת השם של משפחה מסוימת."
   },
   {
     "id": "jarjora",
@@ -4405,10 +4479,7 @@
     "linguisticOrigin": null,
     "historicalCommunities": null,
     "geographicAssociation": null,
-    "alternateSpellings": [
-      "זילברשץ",
-      "Silberschatz"
-    ],
+    "alternateSpellings": [],
     "metadataNote": "שינוי שם המשפחה זילברשץ → בר־ניר מתועד; מניע ותאריך השינוי לא אומתו. אין להסיק מן המילים 'בר' ו'ניר' מדוע בחר בשם."
   },
   {
@@ -4580,9 +4651,17 @@
     "name": "ליבשיץ",
     "latin": "Livshitz",
     "status": "verified",
-    "meaning": "שם משפחה טופונימי, הקשור לשמות של יישובים במרכז אירופה: בין היתר ליבשוץ באזור תורינגיה, ליפשיץ באזור ויימר ולובשיץ בשלזיה. לא ניתן להכריע מהו היישוב הקשור למשפחה מסוימת.",
-    "history": "בכנסת הראשונה כיהנו חברי כנסת ובהם דוד ליבשיץ, מטעם מפ״ם. האטימולוגיה של שם המשפחה ליבשיץ לא אומתה במקור ייעודי.",
+    "meaning": "לפי מילון שמות המשפחה, Livshitz הוא כתיב של Lipschutz, שם מוצא אשכנזי הקשור ליישובים Liebschütz בתורינגיה או Liebeschitz בבוהמיה. מוזיאון אנו מציין יישובים נוספים ביחס לכתיבים הקרובים ליפשיץ.",
+    "history": "דוד ליבשיץ כיהן בכנסת הראשונה מטעם מפ״ם. המילון מקשר במפורש בין Livshitz לבין Lipschutz; מקור שמה של משפחת חבר הכנסת לא נקבע.",
     "sources": [
+      {
+        "title": "Dictionary of American Family Names (2022) — Lipschutz",
+        "url": "https://www.ancestry.com/last-name-meaning/lipschutz"
+      },
+      {
+        "title": "Dictionary of American Family Names — Livshitz, גרסה של Lipschutz",
+        "url": "https://www.familysearch.org/en/surname?surname=Livshitz"
+      },
       {
         "title": "מוזיאון אנו — מקור השם ליפשיץ",
         "url": "https://dbs.anumuseum.org.il/skn/he/c6/e211720/שם_משפחה/ליפשיץ"
@@ -4596,7 +4675,7 @@
     "historicalCommunities": null,
     "geographicAssociation": null,
     "alternateSpellings": [],
-    "metadataNote": "המקור מתעד כהונה בכנסת הראשונה ואינו אסמכתה למקור או למשמעות שם המשפחה. אטימולוגיית שם המשפחה הכללית מתועדת; אין להסיק קשר גנאלוגי אישי למקום מסוים."
+    "metadataNote": "הפירוש הכללי מבוסס על המקור האטימולוגי המצוין; אין בכך הוכחה למוצאה או למניע בחירת השם של משפחה מסוימת."
   },
   {
     "id": "ratzon",
@@ -4732,11 +4811,7 @@
     "linguisticOrigin": null,
     "historicalCommunities": null,
     "geographicAssociation": null,
-    "alternateSpellings": [
-      "זלצמן",
-      "Zaltzman",
-      "Salzmann"
-    ],
+    "alternateSpellings": [],
     "metadataNote": "רשומה חדשה לשינוי שם משפחה של חבר הכנסת הראשונה. השינוי זלצמן → יהודה מתועד במקור פרלמנטרי ראשוני; תאריך ומניע השינוי אינם מאומתים. אין להסיק קשר לנישואיו או לשם פרטי ללא אסמכתה."
   },
   {
