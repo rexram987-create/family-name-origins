@@ -52,3 +52,15 @@ footer{font-size:1rem}
  .metadata dd{font-size:19px;line-height:1.5}
  .metadata-note{font-size:16px;line-height:1.55}
 }
+
+/* Share actions use the existing dark palette and large touch targets. */
+.share-controls{display:flex;align-items:center;flex-wrap:wrap;gap:8px;min-width:0;max-width:100%}
+.share-button{min-height:44px;padding:8px 15px;border:1px solid #9acfff;border-radius:10px;background:#1a2839;color:#b5d9f9;font:inherit;font-weight:700;line-height:1.25;cursor:pointer}
+.share-button:hover{background:#263e55}
+.share-button:focus-visible{outline:2px solid #e9f0fb;outline-offset:3px}
+.share-button:disabled{opacity:.65;cursor:default}
+.share-message{font-size:.92rem;color:#c1dfff;overflow-wrap:anywhere}
+.share-message:empty{display:none}
+.share-url{flex-basis:100%;font-size:.9rem;padding:10px;min-width:0}
+.share-url[hidden]{display:none}
+@media(max-width:520px){header .share-controls{width:100%}}
