@@ -3105,10 +3105,18 @@
     "id": "warhaftig",
     "name": "ורהפטיג",
     "latin": "Warhaftig",
-    "status": "unknown",
-    "meaning": null,
-    "history": "זרח ורהפטיג כיהן בכנסת הראשונה מטעם החזית הדתית המאוחדת. מקור שם המשפחה ורהפטיג לא אומת במקור אטימולוגי מתאים.",
+    "status": "review",
+    "meaning": "השם הגרמני Wahrhaftig מתועד בספרות המחקר כשם משפחה יהודי שמשמעותו דובר אמת או אמיתי. הקשר המדויק שלו לכתיב Warhaftig דורש אימות נוסף.",
+    "history": "זרח ורהפטיג כיהן בכנסת הראשונה מטעם החזית הדתית המאוחדת. הכתיב Warhaftig מתועד, בין היתר, במאגר קהילות מוזיאון אנו.",
     "sources": [
+      {
+        "title": "Names — The Origin of Jewish Family Names, עמ׳ 175 (Wahrhaftig)",
+        "url": "https://ans-names.pitt.edu/ans/article/download/823/822/1648#page=11"
+      },
+      {
+        "title": "מוזיאון אנו — קהילת וולקוביסק (זרח ורהפטיג)",
+        "url": "https://dbs.anumuseum.org.il/skn/e231138"
+      },
       {
         "title": "הכנסת — החזית הדתית המאוחדת בכנסת הראשונה: זרח ורהפטיג (מקור לכהונה בלבד)",
         "url": "https://main.knesset.gov.il/mk/apps/faction/faction-lobby?FactionID=131&KnessetID=1"
@@ -3118,7 +3126,7 @@
     "historicalCommunities": null,
     "geographicAssociation": null,
     "alternateSpellings": [],
-    "metadataNote": "המקור מאמת את השתייכות חבר הכנסת לסיעה ואת השם; אינו מקור אטימולוגי. לא להסיק משמעות משם דומה או ממילה מילונית."
+    "metadataNote": "המאמר עוסק בכתיב Wahrhaftig; אין להניח ללא אסמכתה שזהו מקורו של כל מי שנושא את הכתיב Warhaftig."
   },
   {
     "id": "nurock",
@@ -3143,10 +3151,18 @@
     "id": "shag",
     "name": "שאג",
     "latin": "Shag",
-    "status": "unknown",
-    "meaning": null,
-    "history": "אברהם חיים שאג כיהן בכנסת הראשונה מטעם החזית הדתית המאוחדת. מקור שם המשפחה שאג לא אומת במקור אטימולוגי מתאים.",
+    "status": "review",
+    "meaning": "לא נמצא הסבר מבוסס למקור השם שאג. אין לקבוע שהוא ראשי תיבות או נגזר מפועל עברי ללא תיעוד.",
+    "history": "אברהם חיים שאג מתועד באתר מורשת הכותל גם בשם צוובנר; גם בנו דוד מתועד בשם צוובנר (שאג) באתר הפלמ״ח.",
     "sources": [
+      {
+        "title": "הקרן למורשת הכותל — רבי אברהם חיים שאג",
+        "url": "https://timeline.thekotel.org/רבי-אברהם-חיים-שאג/"
+      },
+      {
+        "title": "אתר הפלמ״ח — דוד צוובנר (שאג)",
+        "url": "https://palmach.org.il/memorial/fighterpage/?itemId=23163"
+      },
       {
         "title": "הכנסת — החזית הדתית המאוחדת בכנסת הראשונה: אברהם חיים שאג (מקור לכהונה בלבד)",
         "url": "https://main.knesset.gov.il/mk/apps/faction/faction-lobby?FactionID=131&KnessetID=1"
@@ -3156,7 +3172,7 @@
     "historicalCommunities": null,
     "geographicAssociation": null,
     "alternateSpellings": [],
-    "metadataNote": "המקור מאמת את השתייכות חבר הכנסת לסיעה ואת השם; אינו מקור אטימולוגי. לא להסיק משמעות משם דומה או ממילה מילונית."
+    "metadataNote": "המקורות ההיסטוריים מתעדים את שמו של אדם מסוים; הם אינם מוכיחים את האטימולוגיה, את מניע הבחירה בשם או מקור משותף לכל נושאיו."
   },
   {
     "id": "goldrat",
@@ -3535,10 +3551,18 @@
     "id": "dovdevani",
     "name": "דובדבני",
     "latin": "Dovdevani",
-    "status": "unknown",
-    "meaning": null,
-    "history": "יחיאל דובדבני כיהן בכנסת הראשונה מטעם מפא״י. מקור שם המשפחה דובדבני לא אומת במקור אטימולוגי ייעודי.",
+    "status": "review",
+    "meaning": "פירוש השם טרם אומת; נמצא תיעוד היסטורי של שמות המשפחה ששימשו את נושא השם.",
+    "history": "יחיאל דובדבני נולד בשם ויינשל; גם דף חבר הכנסת באתר הכנסת מציין את שתי צורות השם.",
     "sources": [
+      {
+        "title": "הכנסת — יחיאל דובדבני (ויינשל)",
+        "url": "https://main.knesset.gov.il/mk/Apps/mk/mk-personal-details/356"
+      },
+      {
+        "title": "מוזיאון הלוחם היהודי במלחמת העולם השנייה — יחיאל דובדבני",
+        "url": "https://www.jwmww2.org/soldier.aspx?id=5440"
+      },
       {
         "title": "רשימת חברי מפא״י בכנסת הראשונה — יחיאל דובדבני (לזיהוי ולכהונה בלבד)",
         "url": "https://he.wikipedia.org/wiki/מפא%22י"
@@ -3552,7 +3576,7 @@
     "historicalCommunities": null,
     "geographicAssociation": null,
     "alternateSpellings": [],
-    "metadataNote": "המקורות מאמתים השתייכות לכנסת הראשונה ולא פירוש אטימולוגי. אין להסיק מקור או משמעות על סמך דמיון למילה מוכרת."
+    "metadataNote": "המקורות ההיסטוריים מתעדים את שמו של אדם מסוים; הם אינם מוכיחים את האטימולוגיה, את מניע הבחירה בשם או מקור משותף לכל נושאיו."
   },
   {
     "id": "idelson",
@@ -3610,20 +3634,31 @@
     "id": "naftali",
     "name": "נפתלי",
     "latin": "Naftali",
-    "status": "unknown",
-    "meaning": null,
-    "history": "בכנסת הראשונה כיהנו חברי כנסת ובהם פרץ נפתלי, מטעם מפא״י. מקור שם המשפחה נפתלי לא אומת במקור אטימולוגי ייעודי.",
+    "status": "verified",
+    "meaning": "שם משפחה המבוסס על השם הפרטי המקראי נפתלי, מן השמות העבריים הקשורים למאבק ולהיאבקות (בראשית ל׳, ח׳).",
+    "history": "חוקרי מוזיאון אנו מציינים תיעוד של Naphtali ו־Nephtalie כשמות משפחה יהודיים באלזס בשנת 1784. פרץ (פריץ) נפתלי מתועד בספרייה הלאומית.",
     "sources": [
+      {
+        "title": "מוזיאון אנו — NAFTALIN (כולל תיעוד של Naphtali ו־Nephtalie)",
+        "url": "https://dbs.anumuseum.org.il/skn/en/c6/e195550/Family_Name/NAFTALIN"
+      },
+      {
+        "title": "הספרייה הלאומית — פרץ נפתלי",
+        "url": "https://www.nli.org.il/he/a-topic/987007265707605171"
+      },
       {
         "title": "הכנסת הראשונה — פרץ נפתלי (מקור לזיהוי ולכהונה בלבד)",
         "url": "https://www.knesset.gov.il/mk/heb/mkindex_current.asp"
       }
     ],
-    "linguisticOrigin": null,
-    "historicalCommunities": null,
-    "geographicAssociation": null,
-    "alternateSpellings": [],
-    "metadataNote": "יש לאמת בהמשך את דף חבר הכנסת האישי ואת האטימולוגיה בנפרד; מקור כללי אינו אסמכתה לפירוש השם."
+    "linguisticOrigin": "עברית מקראית",
+    "historicalCommunities": "יהודי אירופה וצפון אפריקה (בכתיבים מתועדים)",
+    "geographicAssociation": "אלזס, צרפת — תיעוד היסטורי; לא בהכרח מקום מוצא השם",
+    "alternateSpellings": [
+      "Naphtali",
+      "Nephtalie"
+    ],
+    "metadataNote": "הפירוש הכללי של השם מבוסס; אין בכך ראיה לקרבה משפחתית או למועד אימוץ השם במשפחה מסוימת."
   },
   {
     "id": "lavon",
@@ -3679,10 +3714,14 @@
     "id": "ben-asher",
     "name": "בן־אשר",
     "latin": "Ben-Asher",
-    "status": "unknown",
-    "meaning": null,
-    "history": "חיים בן־אשר כיהן בכנסת הראשונה מטעם מפא״י. לא אומת מקור אטימולוגי ייעודי לשם המשפחה בן־אשר.",
+    "status": "review",
+    "meaning": "במובן המילולי בעברית: בן של אדם בשם אשר. לא הוכח שזה היה מקור השם או המניע לבחירתו אצל חיים בן־אשר.",
+    "history": "בלקסיקון הקשרים של אוניברסיטת בן־גוריון מתועד חיים בן־אשר גם בשם פינקל.",
     "sources": [
+      {
+        "title": "לקסיקון הקשרים לסופרים ישראלים — חיים בן־אשר (פינקל)",
+        "url": "https://heksherimlexicon.bgu.ac.il/lexicon-entry/בן-אשר-פינקל-חיים/"
+      },
       {
         "title": "רשימת חברי הכנסת הראשונה — אימות זהות וכהונה בלבד",
         "url": "https://he.wikipedia.org/wiki/הכנסת_הראשונה"
@@ -3692,16 +3731,24 @@
     "historicalCommunities": null,
     "geographicAssociation": null,
     "alternateSpellings": [],
-    "metadataNote": "המקור מציין כהונה בכנסת הראשונה בלבד. פירוש ומקור שם המשפחה לא אומתו, ואין להסיקם מדמיון למילים עבריות."
+    "metadataNote": "המקורות ההיסטוריים מתעדים את שמו של אדם מסוים; הם אינם מוכיחים את האטימולוגיה, את מניע הבחירה בשם או מקור משותף לכל נושאיו."
   },
   {
     "id": "hacarmeli",
     "name": "הכרמלי",
     "latin": "HaCarmeli",
-    "status": "unknown",
-    "meaning": null,
-    "history": "אליהו הכרמלי כיהן בכנסת הראשונה מטעם מפא״י. לא אומת מקור אטימולוגי ייעודי לשם המשפחה הכרמלי.",
+    "status": "review",
+    "meaning": "פירוש השם טרם אומת; נמצא תיעוד היסטורי של שמות המשפחה ששימשו את נושא השם.",
+    "history": "אליהו הכרמלי מתועד גם בשם לולו, בין היתר בקטלוג ספרו ״סכומים״ בספרייה הלאומית.",
     "sources": [
+      {
+        "title": "הספרייה הלאומית — סכומים / אליהו הכרמלי (לולו)",
+        "url": "https://www.nli.org.il/he/books/NNL_ALEPH990011958270205171/NLI"
+      },
+      {
+        "title": "מכון הרצל, אוניברסיטת חיפה — מחקר היסטורי על מפא״י",
+        "url": "https://herzl.haifa.ac.il/images/Mapai.pdf#page=11"
+      },
       {
         "title": "רשימת חברי הכנסת הראשונה — אימות זהות וכהונה בלבד",
         "url": "https://he.wikipedia.org/wiki/הכנסת_הראשונה"
@@ -3711,16 +3758,20 @@
     "historicalCommunities": null,
     "geographicAssociation": null,
     "alternateSpellings": [],
-    "metadataNote": "המקור מציין כהונה בכנסת הראשונה בלבד. פירוש ומקור שם המשפחה לא אומתו, ואין להסיקם מדמיון למילים עבריות."
+    "metadataNote": "המקורות ההיסטוריים מתעדים את שמו של אדם מסוים; הם אינם מוכיחים את האטימולוגיה, את מניע הבחירה בשם או מקור משותף לכל נושאיו."
   },
   {
     "id": "harpaz",
     "name": "הרפז",
     "latin": "Harpaz",
-    "status": "unknown",
-    "meaning": null,
-    "history": "נטע הרפז כיהן בכנסת הראשונה מטעם מפא״י. לא אומת מקור אטימולוגי ייעודי לשם המשפחה הרפז.",
+    "status": "review",
+    "meaning": "שם עברי שנבחר במקום גולדברג במקרה של נטע הרפז. סיבת הבחירה בהרפז לא אומתה.",
+    "history": "תעודת שינוי השם שבארכיון הספרייה הלאומית מתעדת את שינוי שמו של נתן גולדברג לנטע הרפז.",
     "sources": [
+      {
+        "title": "הספרייה הלאומית — תעודת שינוי שם של נטע הרפז (מסמך ארכיוני)",
+        "url": "https://www.nli.org.il/he/archives/NNL_ARCHIVE_AL997009701746605171/NLI"
+      },
       {
         "title": "רשימת חברי הכנסת הראשונה — אימות זהות וכהונה בלבד",
         "url": "https://he.wikipedia.org/wiki/הכנסת_הראשונה"
@@ -3730,7 +3781,7 @@
     "historicalCommunities": null,
     "geographicAssociation": null,
     "alternateSpellings": [],
-    "metadataNote": "המקור מציין כהונה בכנסת הראשונה בלבד. פירוש ומקור שם המשפחה לא אומתו, ואין להסיקם מדמיון למילים עבריות."
+    "metadataNote": "המקורות ההיסטוריים מתעדים את שמו של אדם מסוים; הם אינם מוכיחים את האטימולוגיה, את מניע הבחירה בשם או מקור משותף לכל נושאיו."
   },
   {
     "id": "smilansky",
@@ -3763,10 +3814,14 @@
     "id": "azania",
     "name": "אזניה",
     "latin": "Azania",
-    "status": "unknown",
-    "meaning": null,
-    "history": "ברוך אזניה היה חבר הכנסת הראשונה מטעם מפא״י. האטימולוגיה של שם המשפחה אזניה טרם אומתה במקור מחקרי ייעודי.",
+    "status": "review",
+    "meaning": "פירוש השם טרם אומת; נמצא תיעוד היסטורי של שמות המשפחה ששימשו את נושא השם.",
+    "history": "ברוך אזניה מופיע באתר הכנסת גם בשם אייזנשטדט. סיבת הבחירה בשם אזניה לא תועדה במקור זה.",
     "sources": [
+      {
+        "title": "הכנסת — חברי הכנסת בעבר (ברוך אזניה, אייזנשטדט)",
+        "url": "https://main.knesset.gov.il/mk/apps/mkprevious"
+      },
       {
         "title": "רשימת חברי מפא״י בכנסת הראשונה — זיהוי וכהונה בלבד",
         "url": "https://www.hamichlol.org.il/מפא%22י"
@@ -3780,7 +3835,7 @@
     "historicalCommunities": null,
     "geographicAssociation": null,
     "alternateSpellings": [],
-    "metadataNote": "מקורות הכהונה אינם אסמכתה אטימולוגית; משמעות השם ומוצאו לא אומתו."
+    "metadataNote": "המקורות ההיסטוריים מתעדים את שמו של אדם מסוים; הם אינם מוכיחים את האטימולוגיה, את מניע הבחירה בשם או מקור משותף לכל נושאיו."
   },
   {
     "id": "efrati",
@@ -3821,10 +3876,18 @@
     "id": "bar-rav-hai",
     "name": "בר־רב־האי",
     "latin": "Bar-Rav-Hai",
-    "status": "unknown",
-    "meaning": null,
-    "history": "דוד בר־רב־האי היה חבר הכנסת הראשונה מטעם מפא״י. האטימולוגיה של שם המשפחה בר־רב־האי טרם אומתה במקור מחקרי ייעודי.",
+    "status": "review",
+    "meaning": "פירוש השם טרם אומת; נמצא תיעוד היסטורי של שמות המשפחה ששימשו את נושא השם.",
+    "history": "דוד בר־רב־האי מתועד באנציקלופדיה של דוד תדהר גם בשם בורובוי; אביו היה ישראל יעקב בורובוי.",
     "sources": [
+      {
+        "title": "אנציקלופדיה לחלוצי היישוב ובוניו — דוד בר־רב־האי (בורובוי)",
+        "url": "https://www.tidhar.tourolib.org/tidhar/view/2/981"
+      },
+      {
+        "title": "הכנסת — דוד בר־רב־האי",
+        "url": "https://main.knesset.gov.il/mk/Apps/mk/mk-personal-details/313"
+      },
       {
         "title": "רשימת חברי מפא״י בכנסת הראשונה — זיהוי וכהונה בלבד",
         "url": "https://www.hamichlol.org.il/מפא%22י"
@@ -3838,7 +3901,7 @@
     "historicalCommunities": null,
     "geographicAssociation": null,
     "alternateSpellings": [],
-    "metadataNote": "מקורות הכהונה אינם אסמכתה אטימולוגית; משמעות השם ומוצאו לא אומתו."
+    "metadataNote": "המקורות ההיסטוריים מתעדים את שמו של אדם מסוים; הם אינם מוכיחים את האטימולוגיה, את מניע הבחירה בשם או מקור משותף לכל נושאיו."
   },
   {
     "id": "govrin",
@@ -4017,10 +4080,14 @@
     "id": "livneh",
     "name": "ליבנה",
     "latin": "Livneh",
-    "status": "unknown",
-    "meaning": null,
-    "history": "בכנסת הראשונה כיהנו חברי כנסת ובהם אליעזר ליבנה, מטעם מפא״י. מקור שם המשפחה ליבנה לא אומת במקור אטימולוגי ייעודי.",
+    "status": "review",
+    "meaning": "פירוש השם טרם אומת; נמצא תיעוד היסטורי של שמות המשפחה ששימשו את נושא השם.",
+    "history": "אליעזר ליבנה מתועד גם בשם ליבנשטיין בקטלוג ארכיון הספרייה הלאומית.",
     "sources": [
+      {
+        "title": "הספרייה הלאומית — ליבנה (ליבנשטיין) אליעזר",
+        "url": "https://www.nli.org.il/he/archives/NNL_ARCHIVE_AL997014223434105171/NLI"
+      },
       {
         "title": "רשימת חברי הכנסת הראשונה — מפא״י (לזיהוי ולכהונה בלבד)",
         "url": "https://www.hamichlol.org.il/תבנית:חברי_הכנסת_הראשונה"
@@ -4030,7 +4097,7 @@
     "historicalCommunities": null,
     "geographicAssociation": null,
     "alternateSpellings": [],
-    "metadataNote": "מקור הרשימה מתעד את כהונת חבר הכנסת בלבד; אינו מבסס משמעות או מוצא לשם המשפחה."
+    "metadataNote": "המקורות ההיסטוריים מתעדים את שמו של אדם מסוים; הם אינם מוכיחים את האטימולוגיה, את מניע הבחירה בשם או מקור משותף לכל נושאיו."
   },
   {
     "id": "netzer",
@@ -4086,10 +4153,14 @@
     "id": "sheri",
     "name": "שרי",
     "latin": "Sheri",
-    "status": "unknown",
-    "meaning": null,
-    "history": "ראובן שרי כיהן בכנסת הראשונה מטעם מפא״י. האטימולוגיה של שם המשפחה שרי לא אומתה במקור ייעודי.",
+    "status": "review",
+    "meaning": "פירוש השם טרם אומת; נמצא תיעוד היסטורי של שמות המשפחה ששימשו את נושא השם.",
+    "history": "ראובן שרי מתועד גם בשם שרייבמן בתיאור תצלום ארכיוני של עצרת סיום מלחמת העולם השנייה.",
     "sources": [
+      {
+        "title": "הספרייה הלאומית — תצלום ארכיוני ובו ראובן שרייבמן (שרי)",
+        "url": "https://www.nli.org.il/en/archives/NNL_ARCHIVE_AL997009633553405171/NLI"
+      },
       {
         "title": "ועדת הבחירות המרכזית — תוצאות הבחירות לכנסת הראשונה ושמות הנבחרים (לזיהוי בלבד)",
         "url": "https://www.gov.il/BlobFolder/guide/election-committee-history/en/history_election-dates_knesset1-results.pdf"
@@ -4103,16 +4174,20 @@
     "historicalCommunities": null,
     "geographicAssociation": null,
     "alternateSpellings": [],
-    "metadataNote": "מקורות רשמיים מאמתים חברות בכנסת הראשונה; אינם מאמתים פירוש, לשון מקור או מוצא משפחתי."
+    "metadataNote": "המקורות ההיסטוריים מתעדים את שמו של אדם מסוים; הם אינם מוכיחים את האטימולוגיה, את מניע הבחירה בשם או מקור משותף לכל נושאיו."
   },
   {
     "id": "tavori",
     "name": "תבורי",
     "latin": "Tavori",
-    "status": "unknown",
-    "meaning": null,
-    "history": "אפרים תבורי כיהן בכנסת הראשונה מטעם מפא״י. האטימולוגיה של שם המשפחה תבורי לא אומתה במקור ייעודי.",
+    "status": "review",
+    "meaning": "פירוש השם טרם אומת; נמצא תיעוד היסטורי של שמות המשפחה ששימשו את נושא השם.",
+    "history": "לקסיקון הספרות העברית החדשה מציין את אפרים תבורי גם בשם פופיק.",
     "sources": [
+      {
+        "title": "לקסיקון הספרות העברית החדשה — אפרים תבורי (פופיק)",
+        "url": "https://benyehuda.org/lexicon/03666.php"
+      },
       {
         "title": "ועדת הבחירות המרכזית — תוצאות הבחירות לכנסת הראשונה ושמות הנבחרים (לזיהוי בלבד)",
         "url": "https://www.gov.il/BlobFolder/guide/election-committee-history/en/history_election-dates_knesset1-results.pdf"
@@ -4126,7 +4201,7 @@
     "historicalCommunities": null,
     "geographicAssociation": null,
     "alternateSpellings": [],
-    "metadataNote": "מקורות רשמיים מאמתים חברות בכנסת הראשונה; אינם מאמתים פירוש, לשון מקור או מוצא משפחתי."
+    "metadataNote": "המקורות ההיסטוריים מתעדים את שמו של אדם מסוים; הם אינם מוכיחים את האטימולוגיה, את מניע הבחירה בשם או מקור משותף לכל נושאיו."
   },
   {
     "id": "tabib",
@@ -4625,10 +4700,14 @@
     "id": "yellin-mor",
     "name": "ילין־מור",
     "latin": "Yellin-Mor",
-    "status": "unknown",
-    "meaning": null,
-    "history": "נתן ילין־מור כיהן בכנסת הראשונה מטעם רשימת הלוחמים. מקור שם המשפחה ילין־מור לא אומת במחקר אטימולוגי ייעודי.",
+    "status": "review",
+    "meaning": "פירוש השם טרם אומת; נמצא תיעוד היסטורי של שמות המשפחה ששימשו את נושא השם.",
+    "history": "נתן ילין־מור מתועד גם בשם פרידמן ובצורה פרידמן־ילין; אין במקור זה הסבר אטימולוגי לשם ילין־מור.",
     "sources": [
+      {
+        "title": "אתר מורשת לח״י — נתן ילין־מור (פרידמן)",
+        "url": "https://lehi.org.il/he/%D7%99%D7%9C%D7%99%D7%9F%D6%BE%D7%9E%D7%95%D7%A8-%D7%A4%D7%A8%D7%99%D7%93%D7%9E%D7%9F-%D7%A0%D7%AA%D7%9F-%D7%B4%D7%92%D7%A8%D7%90%D7%B4/"
+      },
       {
         "title": "חברי הכנסת הראשונה — רשימת חברים לפי סיעות (לזיהוי ולכהונה בלבד)",
         "url": "https://en.wikipedia.org/wiki/List_of_members_of_the_first_Knesset"
@@ -4638,7 +4717,7 @@
     "historicalCommunities": null,
     "geographicAssociation": null,
     "alternateSpellings": [],
-    "metadataNote": "המקור מתעד את כהונת חבר הכנסת בלבד, ואינו אסמכתה לפירוש האטימולוגי של שם המשפחה."
+    "metadataNote": "המקורות ההיסטוריים מתעדים את שמו של אדם מסוים; הם אינם מוכיחים את האטימולוגיה, את מניע הבחירה בשם או מקור משותף לכל נושאיו."
   },
   {
     "id": "el-zoubi",
@@ -4663,20 +4742,28 @@
     "id": "yeshayahu-sharabi",
     "name": "ישעיהו־שרעבי",
     "latin": "Yeshayahu-Sharabi",
-    "status": "unknown",
-    "meaning": null,
-    "history": "ישראל ישעיהו־שרעבי כיהן בכנסת הראשונה מטעם מפא״י. מקור שם המשפחה ישעיהו־שרעבי לא אומת במקור אטימולוגי ייעודי.",
+    "status": "review",
+    "meaning": "הרכיב שרעבי הוא שם ממקור גאוגרפי תימני, הקשור לאזור שרעב. מקור הצירוף המלא ישעיהו־שרעבי אינו מבוסס במקורות שנבדקו.",
+    "history": "החוקר אלכסנדר ביידר מונה את שרעבי בין שמות המשפחה המבוססים על שמות מקומות בתימן ומתעד הופעה של השם בירושלים במאה ה־18. ישראל ישעיהו־שרעבי כיהן בכנסת הראשונה.",
     "sources": [
+      {
+        "title": "Alexander Beider (2023) — Surnames of Jewish People in the Land of Israel",
+        "url": "https://www.mdpi.com/2313-5778/7/3/49"
+      },
+      {
+        "title": "מוזיאון אנו — מקור השם שרעבי",
+        "url": "https://dbs.anumuseum.org.il/skn/he/c6/e122998/שם_משפחה/שרעבי"
+      },
       {
         "title": "תיעוד כהונת ישראל ישעיהו־שרעבי בכנסת — לא מקור אטימולוגי",
         "url": "https://main.knesset.gov.il/mk/pages/mkpub.aspx?mkid=441"
       }
     ],
     "linguisticOrigin": null,
-    "historicalCommunities": null,
-    "geographicAssociation": null,
+    "historicalCommunities": "יהודי תימן — לרכיב שרעבי",
+    "geographicAssociation": "שרעב, תימן — לרכיב שרעבי",
     "alternateSpellings": [],
-    "metadataNote": "המקור תומך בזהות ובכהונה בלבד. אין להסיק ממנו משמעות, מוצא לשוני או מקור משפחתי. אומתה כהונה בכנסת הראשונה בדף האישי באתר הכנסת; מקור זה אינו מוכיח אטימולוגיה."
+    "metadataNote": "האימות מתייחס לרכיב שרעבי בלבד; אין להסיק ממנו את מקור הרכיב ישעיהו או נסיבות יצירת הצירוף."
   },
   {
     "id": "preminger",
