@@ -2639,8 +2639,16 @@
     "latin": "Aram",
     "status": "unknown",
     "meaning": null,
-    "history": "משה ארם (קזנובסקי) כיהן/ה בכנסת הראשונה במסגרת סיעת מפ״ם, כפי שמתועד ברשימת הסיעה הרשמית באתר הכנסת. פירושו האטימולוגי של שם המשפחה ארם טרם אומת.",
+    "history": "משה ארם כיהן בכנסת הראשונה מטעם מפ״ם. באתר הכנסת מצוין השם קזנובסקי ואילו בקטלוג ספרייה לאומית מצוין קזרנובסקי. מקור השם ארם טרם אומת.",
     "sources": [
+      {
+        "title": "הספרייה הלאומית — ארם (קזרנובסקי), משה",
+        "url": "https://www.nli.org.il/he/archives/NNL_ARCHIVE_AL997014223426905171/NLI"
+      },
+      {
+        "title": "הכנסת — משה ארם (קזנובסקי)",
+        "url": "https://main.knesset.gov.il/mk/apps/mkprevious/main/previous-knesset-mks/all-previous-mks"
+      },
       {
         "title": "אתר הכנסת — רשימת חברי מפ״ם בכנסת הראשונה: משה ארם (קזנובסקי) (תיעוד כהונה, לא אטימולוגיה)",
         "url": "https://main.knesset.gov.il/mk/apps/faction/faction-lobby?FactionID=105&KnessetID=1"
@@ -2650,7 +2658,7 @@
     "historicalCommunities": null,
     "geographicAssociation": null,
     "alternateSpellings": [],
-    "metadataNote": "נוסף במסגרת פרויקט הכנסת הראשונה. התיעוד מאמת את שם המשפחה ואת כהונת חבר/ת הכנסת, אך אינו מספק פירוש אטימולוגי. אין להציג משמעות משוערת כעובדה."
+    "metadataNote": "יש פער בכתיב השם הקודם במקורות. אין להסיק מהו הכתיב המקורי או מה מקור השם החדש בלי תיעוד נוסף."
   },
   {
     "id": "bader",
@@ -2848,10 +2856,18 @@
     "id": "raziel-naor",
     "name": "רזיאל־נאור",
     "latin": "Raziel-Naor",
-    "status": "unknown",
-    "meaning": null,
-    "history": "אסתר רזיאל־נאור כיהן/ה בכנסת הראשונה מטעם תנועת החרות. שם המשפחה רזיאל־נאור מתועד ברשימת חברי הסיעה, אך פירושו האטימולוגי המדויק בהקשר המשפחתי לא אומת במסגרת הוספה זו.",
+    "status": "review",
+    "meaning": "שם כפול המשלב במקרה המתועד את שם משפחתה רזיאל ואת שם בעלה נאור. האטימולוגיה של כל אחד מן השמות טרם אומתה.",
+    "history": "אסתר רזיאל־נאור הייתה בתו של מרדכי אברהם רזיאל (רוזנסון) ורעייתו של יהודה נאור. שני חלקי השם קשורים אפוא לשמות ששימשו את משפחתה ואת בעלה; מניע בחירתם אינו מתועד במקורות אלה.",
     "sources": [
+      {
+        "title": "אתר לוחמי האצ״ל — אסתר רזיאל נאור, מידע משפחתי",
+        "url": "https://etzelmembers.org.il/text.php?id=7"
+      },
+      {
+        "title": "יהודה לפידות — נשים באצ״ל, אתר דעת (מידע על יהודה נאור)",
+        "url": "https://www.daat.ac.il/DAAT/history/maamarim/nashim-2.htm"
+      },
       {
         "title": "כנסת פתוחה — חברי תנועת החרות בכנסת הראשונה: אסתר רזיאל־נאור (תיעוד כהונה בלבד)",
         "url": "https://oknesset.org/factions/2/153.html"
@@ -2861,7 +2877,7 @@
     "historicalCommunities": null,
     "geographicAssociation": null,
     "alternateSpellings": [],
-    "metadataNote": "פרויקט הכנסת הראשונה: מקור חברי הסיעה נשען על נתוני הכנסת ומאמת השתייכות היסטורית, לא מקור אטימולוגי. אין להסיק מקור שם משפחה או קשר משפחתי ממשמעות מילולית משוערת."
+    "metadataNote": "התיעוד מתייחס לאדם מסוים ולשמות ששימשו אותו או את משפחתו; אין הוא מוכיח את מקור שם המשפחה או את סיבת הבחירה בו."
   },
   {
     "id": "ben-eliezer",
@@ -2940,10 +2956,14 @@
     "id": "persitz",
     "name": "פרסיץ",
     "latin": "Persitz",
-    "status": "unknown",
-    "meaning": null,
-    "history": "שושנה פרסיץ נכלל/ה ברשימת מועמדי הציונים הכלליים לאספה המכוננת (הכנסת הראשונה), במסמך היסטורי של הכנסת. משמעות שם המשפחה פרסיץ טרם אומתה במסגרת הוספה זו.",
+    "status": "review",
+    "meaning": "מקור השם טרם אומת; נמצא מידע היסטורי על השם במשפחה מסוימת.",
+    "history": "שושנה פרסיץ נולדה למשפחת זלטופולסקי בקייב וכיהנה בשלוש הכנסות הראשונות, לפי ספריית פוזן לתרבות יהודית.",
     "sources": [
+      {
+        "title": "Posen Library of Jewish Culture and Civilization — Shoshana Persits",
+        "url": "https://www.posenlibrary.com/author/shoshana-persits"
+      },
       {
         "title": "ארכיון הכנסת — רשימת מועמדי הציונים הכלליים לאספה המכוננת: שושנה פרסיץ (תיעוד מועמדות בלבד)",
         "url": "https://main.knesset.gov.il/News/PressReleases/Documents/130113.pdf"
@@ -2953,7 +2973,7 @@
     "historicalCommunities": null,
     "geographicAssociation": null,
     "alternateSpellings": [],
-    "metadataNote": "מסמך הכנסת מאמת הופעה ברשימת מועמדים, לא בהכרח כהונה בפועל; אין להשתמש בו לבדו כהוכחה לכהונה. האטימולוגיה טרם אומתה."
+    "metadataNote": "התיעוד מתייחס לאדם מסוים ולשמות ששימשו אותו או את משפחתו; אין הוא מוכיח את מקור שם המשפחה או את סיבת הבחירה בו."
   },
   {
     "id": "sapir",
@@ -3086,10 +3106,26 @@
     "id": "unna",
     "name": "אונא",
     "latin": "Unna",
-    "status": "unknown",
-    "meaning": null,
-    "history": "משה אונא כיהן בכנסת הראשונה מטעם החזית הדתית המאוחדת. מקור שם המשפחה אונא לא אומת במקור אטימולוגי מתאים.",
+    "status": "verified",
+    "meaning": "לפי רבי בנציון קגנוף, השם היהודי אונא (Unna) נגזר משם העיר אונא שבגרמניה. מילון שמות המשפחה האמריקניים מציע לכתיב Unna גם מקור אפשרי בשם הפרטי הנשי אנה, במשפחות בעלות רקע אירופי אחר.",
+    "history": "משה אונא כיהן בכנסת הראשונה. בארכיון המרכזי לתולדות העם היהודי מופיע תיעוד של הרב יצחק אונא (Isak Unna), יליד וירצבורג שבגרמניה.",
     "sources": [
+      {
+        "title": "Benzion Kaganoff — Unna, מובא ב־Forebears",
+        "url": "https://forebears.io/surnames/unna"
+      },
+      {
+        "title": "Generations, Jewish Genealogical Society of St. Louis, יולי 2004, עמ׳ 3 — Unna",
+        "url": "https://stlgs.org/media/j-sig/generations-2004-jul.pdf#page=3"
+      },
+      {
+        "title": "Dictionary of American Family Names — Unna (מקור חלופי)",
+        "url": "https://www.familysearch.org/en/surname?surname=Unna"
+      },
+      {
+        "title": "הספרייה הלאומית — ארכיון הרב יצחק אונא",
+        "url": "https://www.nli.org.il/he/archives/NNL_CAHJP990043435160205171/NLI"
+      },
       {
         "title": "הכנסת — החזית הדתית המאוחדת בכנסת הראשונה: משה אונא (מקור לכהונה בלבד)",
         "url": "https://main.knesset.gov.il/mk/apps/faction/faction-lobby?FactionID=131&KnessetID=1"
@@ -3097,9 +3133,9 @@
     ],
     "linguisticOrigin": null,
     "historicalCommunities": null,
-    "geographicAssociation": null,
+    "geographicAssociation": "אונא, גרמניה — פירוש גאוגרפי לפי קגנוף",
     "alternateSpellings": [],
-    "metadataNote": "המקור מאמת את השתייכות חבר הכנסת לסיעה ואת השם; אינו מקור אטימולוגי. לא להסיק משמעות משם דומה או ממילה מילונית."
+    "metadataNote": "הפירוש הגאוגרפי נתמך במקור ייעודי לשמות יהודיים; פרסומים המצטטים את קגנוף אינם מקורות עצמאיים. הפירוש החלופי אינו בהכרח יהודי. אין להסיק שהמשפחה המסוימת אכן באה מן העיר."
   },
   {
     "id": "warhaftig",
@@ -3938,10 +3974,14 @@
     "id": "drori",
     "name": "דרורי",
     "latin": "Drori",
-    "status": "unknown",
-    "meaning": null,
-    "history": "בכנסת הראשונה כיהנו חברי כנסת ובהם חסיה דרורי, מטעם מפא״י. המקור האטימולוגי של שם המשפחה דרורי לא אומת במחקר ייעודי.",
+    "status": "review",
+    "meaning": "מקור השם טרם אומת; נמצא מידע היסטורי על השם במשפחה מסוימת.",
+    "history": "חסיה דרורי, חברת הכנסת הראשונה, מופיעה גם בשם קופפרמינץ במחקר שימור אתרי המורשת בכפר יחזקאל. המחקר מזכיר גם הרצאה שפורסמה תחת השם חסיה קופפרמינץ.",
     "sources": [
+      {
+        "title": "רשות מקרקעי ישראל — סקר אתרי מורשת בכפר יחזקאל, עמ׳ 23",
+        "url": "https://apps.land.gov.il/IturTabotData/nispachim/tzafon/2057269/71_אתרי_מורשת.pdf#page=23"
+      },
       {
         "title": "List of members of the first Knesset — אימות זהות וכהונה בלבד",
         "url": "https://en.wikipedia.org/wiki/List_of_members_of_the_first_Knesset"
@@ -3951,7 +3991,7 @@
     "historicalCommunities": null,
     "geographicAssociation": null,
     "alternateSpellings": [],
-    "metadataNote": "המקור מעיד על זהות חבר הכנסת והכהונה בלבד; הוא אינו מקור מחקרי לאטימולוגיית שם המשפחה."
+    "metadataNote": "התיעוד מתייחס לאדם מסוים ולשמות ששימשו אותו או את משפחתו; אין הוא מוכיח את מקור שם המשפחה או את סיבת הבחירה בו."
   },
   {
     "id": "frumkin",
@@ -4308,10 +4348,14 @@
     "id": "kanev",
     "name": "קנב",
     "latin": "Kanev",
-    "status": "unknown",
-    "meaning": null,
-    "history": "בכנסת הראשונה כיהנו חברי כנסת ובהם יצחק קנב, מטעם מפא״י. אין בידינו אסמכתה מחקרית מספקת לפירוש האטימולוגי של שם המשפחה קנב.",
+    "status": "review",
+    "meaning": "מקור השם טרם אומת; נמצא מידע היסטורי על השם במשפחה מסוימת.",
+    "history": "יצחק קנב, חבר הכנסת הראשונה, מתועד בכרטיס הארכיוני של הספרייה הלאומית בשם קנב (קניבסקי).",
     "sources": [
+      {
+        "title": "הספרייה הלאומית — קנב (קניבסקי), יצחק",
+        "url": "https://www.nli.org.il/he/archives/NNL_ARCHIVE_AL997014223289605171/NLI"
+      },
       {
         "title": "חברי הכנסת הראשונה — רשימת חברי הכנסת לפי סיעה (אימות חברות בלבד)",
         "url": "https://he.wikipedia.org/wiki/הכנסת_הראשונה"
@@ -4325,7 +4369,7 @@
     "historicalCommunities": null,
     "geographicAssociation": null,
     "alternateSpellings": [],
-    "metadataNote": "המקורות מאמתים זהות וכהונה, ולא אטימולוגיה; יש להשלים מקור ייעודי לפני קביעת משמעות."
+    "metadataNote": "התיעוד מתייחס לאדם מסוים ולשמות ששימשו אותו או את משפחתו; אין הוא מוכיח את מקור שם המשפחה או את סיבת הבחירה בו."
   },
   {
     "id": "bash",
@@ -4358,10 +4402,14 @@
     "id": "gloska",
     "name": "גלוסקא",
     "latin": "Glosca",
-    "status": "unknown",
-    "meaning": null,
-    "history": "זכריה גלוסקא כיהן בכנסת הראשונה מטעם התאחדות התימנים בישראל. מקור שם המשפחה גלוסקא לא אומת במחקר אטימולוגי ייעודי.",
+    "status": "review",
+    "meaning": "בלשון חז״ל גלוסקא היא מאפה לחם; במילון משנת 1933 מופיע גם כתיב זה לצד לחמנית. הקשר האטימולוגי לשם המשפחה גלוסקא לא הוכח.",
+    "history": "זכריה גלוסקא כיהן בכנסת הראשונה מטעם התאחדות התימנים בישראל. האקדמיה ללשון העברית מתעדת את המילה גלוסקא כמונח קולינרי.",
     "sources": [
+      {
+        "title": "האקדמיה ללשון העברית — גלוסקה, מילון כלכלת הבית 1933 (גלוסקא במקור)",
+        "url": "https://terms.hebrew-academy.org.il/munnah/106406_1/גְּלֻסְקָה"
+      },
       {
         "title": "רשימת חברי הכנסת הראשונה לפי סיעות — לאימות זהות וכהונה בלבד",
         "url": "https://www.hamichlol.org.il/תבנית:חברי_הכנסת_הראשונה"
@@ -4375,16 +4423,24 @@
     "historicalCommunities": null,
     "geographicAssociation": null,
     "alternateSpellings": [],
-    "metadataNote": "מקורות אלה מאמתים חברות בכנסת הראשונה ולא את המשמעות או המקור הלשוני של שם המשפחה."
+    "metadataNote": "המקור הלשוני מאמת את משמעות המילה בלבד, לא את מוצא שם המשפחה. אין להסיק מקצוע מסורתי של משפחה מהשם."
   },
   {
     "id": "elishar",
     "name": "אלישר",
     "latin": "Elishar",
-    "status": "unknown",
-    "meaning": null,
-    "history": "אליהו אלישר כיהן בכנסת הראשונה מטעם ספרדים ועדות המזרח. מקור שם המשפחה אלישר לא אומת במחקר אטימולוגי ייעודי.",
+    "status": "review",
+    "meaning": "האטימולוגיה של השם אלישר אינה מוכחת. קיימות מסורות יוחסין שונות על המשפחה, ומחקר גנאלוגי מזהיר מפני סתירות ביניהן.",
+    "history": "במאמר בכתב העת של החברה הגנאלוגית הישראלית מוזכר תיעוד של אברהם אלישר בשער ספר שנדפס בשנת 1712, וכן אזכור מוקדם יותר של חכם בשם אליסר בשנת 1504. מחקר במכון הבינלאומי לגנאלוגיה יהודית עסק במשפחת אלישר כחלק מן האליטה הספרדית בארץ.",
     "sources": [
+      {
+        "title": "החברה הגנאלוגית הישראלית — שרשרת הדורות, כרך 25 גיליון 2, דיון במשפחת אלישר",
+        "url": "https://isragen.org.il/sd/Vol-25-2H.pdf#page=23"
+      },
+      {
+        "title": "International Institute for Jewish Genealogy — Sephardic Elites research",
+        "url": "https://iijg.org/research/sephardic-elites/"
+      },
       {
         "title": "רשימת חברי הכנסת הראשונה לפי סיעות — לאימות זהות וכהונה בלבד",
         "url": "https://www.hamichlol.org.il/תבנית:חברי_הכנסת_הראשונה"
@@ -4398,7 +4454,7 @@
     "historicalCommunities": null,
     "geographicAssociation": null,
     "alternateSpellings": [],
-    "metadataNote": "מקורות אלה מאמתים חברות בכנסת הראשונה ולא את המשמעות או המקור הלשוני של שם המשפחה."
+    "metadataNote": "התיעוד מצביע על עתיקות השם אך אינו מכריע מה פירושו, ואין להסיק ממנו שושלת ודאית לכל נושאיו."
   },
   {
     "id": "elmalih",
@@ -4558,10 +4614,14 @@
     "id": "gil-yaakov",
     "name": "גיל",
     "latin": "Gil",
-    "status": "unknown",
-    "meaning": null,
-    "history": "יעקב גיל כיהן בכנסת הראשונה מטעם הציונים הכלליים. מקור שם המשפחה גיל לא אומת במקור אטימולוגי ייעודי.",
+    "status": "review",
+    "meaning": "מקור השם טרם אומת; נמצא מידע היסטורי על השם במשפחה מסוימת.",
+    "history": "יעקב גיל, חבר הכנסת הראשונה, מופיע בדף האישי באתר הכנסת בשם יעקב גיל (ליפשיץ).",
     "sources": [
+      {
+        "title": "הכנסת — יעקב גיל (ליפשיץ)",
+        "url": "https://main.knesset.gov.il/mk/pages/mkpersonaldetails.aspx?mkid=339"
+      },
       {
         "title": "חברי הכנסת הראשונה — רשימה לפי סיעות (לאימות כהונה בלבד)",
         "url": "https://www.hamichlol.org.il/תבנית:חברי_הכנסת_הראשונה"
@@ -4571,16 +4631,28 @@
     "historicalCommunities": null,
     "geographicAssociation": null,
     "alternateSpellings": [],
-    "metadataNote": "המקור מאמת זהות וחברות בכנסת הראשונה בלבד; אין בו אימות למשמעות שם המשפחה."
+    "metadataNote": "התיעוד מתייחס לאדם מסוים ולשמות ששימשו אותו או את משפחתו; אין הוא מוכיח את מקור שם המשפחה או את סיבת הבחירה בו."
   },
   {
     "id": "kook",
     "name": "קוק",
     "latin": "Kook",
-    "status": "unknown",
-    "meaning": null,
-    "history": "הלל קוק כיהן בכנסת הראשונה מטעם תנועת החרות. מקור שם המשפחה קוק לא אומת במקור אטימולוגי ייעודי.",
+    "status": "review",
+    "meaning": "במשפחת הרב אברהם יצחק הכהן קוק קיימת עדות משפחתית על אימוץ השם בעקבות הסדרי גיוס ברוסיה. פירושו הלשוני של השם המקורי אינו ידוע בוודאות.",
+    "history": "ר׳ שמואל קוק, אחי הרב קוק, כתב כי אביו שלמה זלמן נרשם כבנו של חייט בדווינסק, ומאז נשאו צאצאיו את השם קוק. הלל קוק, חבר הכנסת הראשונה, היה אחיינו של הרב אברהם יצחק קוק לפי מחקר שפורסם באוניברסיטת חיפה.",
     "sources": [
+      {
+        "title": "משה נחמני — מאיפה הגיע השם קוק? עדות ר׳ שמואל קוק",
+        "url": "https://hakibbutz.org.il/1936"
+      },
+      {
+        "title": "מכון הרצל, אוניברסיטת חיפה — מחקר על הלל קוק",
+        "url": "https://herzl.haifa.ac.il/images/hillelkooksamuelmerlin.pdf#page=438"
+      },
+      {
+        "title": "Dictionary of American Family Names, 2022 — Kook",
+        "url": "https://www.ancestry.com/last-name-meaning/kook"
+      },
       {
         "title": "חברי הכנסת הראשונה — רשימה לפי סיעות (לאימות כהונה בלבד)",
         "url": "https://www.hamichlol.org.il/תבנית:חברי_הכנסת_הראשונה"
@@ -4590,7 +4662,7 @@
     "historicalCommunities": null,
     "geographicAssociation": null,
     "alternateSpellings": [],
-    "metadataNote": "המקור מאמת זהות וחברות בכנסת הראשונה בלבד; אין בו אימות למשמעות שם המשפחה."
+    "metadataNote": "הסיפור מובא בשם בן המשפחה בצירוף צילום קטע ממכתב; הוא מלמד על אימוץ השם במשפחה זו בלבד. מילון שמות המשפחה האמריקניים מציין Kook כצורה של Kuk בקרב יהודים באמריקה, אך אין בכך ביסוס לאטימולוגיה של משפחת הרב קוק."
   },
   {
     "id": "merlin",
@@ -4891,10 +4963,18 @@
     "id": "simhoni",
     "name": "שמחוני",
     "latin": "Simhoni",
-    "status": "unknown",
-    "meaning": null,
-    "history": "בכנסת הראשונה כיהנו חברי כנסת ובהם יהודית שמחוני, מטעם מפא״י. האטימולוגיה של שם המשפחה שמחוני לא אומתה במקור ייעודי.",
+    "status": "review",
+    "meaning": "מקור השם טרם אומת; נמצא מידע היסטורי על השם במשפחה מסוימת.",
+    "history": "יהודית שמחוני הייתה בתם של בת־יה ומשה יבזורי, לפי אתר ההנצחה של קבוצת גבע. בדף הנצחת בנה אסף מתועדים הוריו יהודית ומרדכי שמחוני.",
     "sources": [
+      {
+        "title": "קבוצת גבע — יהודית שמחוני",
+        "url": "https://memorial.kvgeva.org.il/index.php/sh/179-simhoni-yehudit"
+      },
+      {
+        "title": "קבוצת גבע — אסף שמחוני, מידע משפחתי",
+        "url": "https://memorial.kvgeva.org.il/index.php/idf-fallen/182-simhoni-asaf"
+      },
       {
         "title": "תיעוד חברי הכנסת הראשונה — יהודית שמחוני (כהונה בלבד)",
         "url": "https://he.wikipedia.org/wiki/הכנסת_הראשונה"
@@ -4904,7 +4984,7 @@
     "historicalCommunities": null,
     "geographicAssociation": null,
     "alternateSpellings": [],
-    "metadataNote": "המקור מתעד כהונה בכנסת הראשונה ואינו אסמכתה למקור או למשמעות שם המשפחה."
+    "metadataNote": "התיעוד מתייחס לאדם מסוים ולשמות ששימשו אותו או את משפחתו; אין הוא מוכיח את מקור שם המשפחה או את סיבת הבחירה בו."
   },
   {
     "id": "hacohen",
@@ -4952,10 +5032,14 @@
     "id": "cohen-maguri",
     "name": "כהן־מגורי",
     "latin": "Cohen-Maguri",
-    "status": "unknown",
-    "meaning": null,
+    "status": "review",
+    "meaning": "הרכיב כהן קשור לתואר הכוהן במסורת היהודית. מקורו של הרכיב מגורי ושל הצירוף המלא כהן־מגורי טרם אומת.",
     "history": "חיים כהן־מגורי כיהן בכנסת הראשונה מטעם חרות. מקורו האטימולוגי של שם המשפחה כהן־מגורי לא אומת במקור מחקרי ייעודי.",
     "sources": [
+      {
+        "title": "מוזיאון אנו — מקור השם כהן (לרכיב כהן בלבד)",
+        "url": "https://dbs.anumuseum.org.il/skn/he/c6/e246942/שם_משפחה/כהן"
+      },
       {
         "title": "רשימת חברי הכנסת הראשונה — אימות זהות וכהונה בלבד",
         "url": "https://en.wikipedia.org/wiki/List_of_members_of_the_first_Knesset"
@@ -4965,7 +5049,7 @@
     "historicalCommunities": null,
     "geographicAssociation": null,
     "alternateSpellings": [],
-    "metadataNote": "המקור מתעד את חבר הכנסת ולא את האטימולוגיה של שם המשפחה. נדרשת בדיקת מקור ייעודי לפני ייחוס משמעות."
+    "metadataNote": "המקור האטימולוגי מתייחס לכהן בלבד. אין לראות בשם כהן הוכחה לייחוס כהונה של אדם מסוים."
   },
   {
     "id": "jabotinsky",
@@ -4973,8 +5057,12 @@
     "latin": "Jabotinsky",
     "status": "unknown",
     "meaning": null,
-    "history": "ארי ז׳בוטינסקי כיהן בכנסת הראשונה מטעם חרות. מקורו האטימולוגי של שם המשפחה ז׳בוטינסקי לא אומת במקור מחקרי ייעודי.",
+    "history": "ארי ז׳בוטינסקי, חבר הכנסת הראשונה, היה בנו של זאב ז׳בוטינסקי. מאמר מחקרי על ארי מתעד את הכתיב הרוסי־לטיני Zhabotinsky אצל אביו. מקורו האטימולוגי של השם עדיין לא אומת.",
     "sources": [
+      {
+        "title": "Aequationes mathematicae — Eri Jabotinsky, mathematician and politician: a short biography, 2021",
+        "url": "https://link.springer.com/article/10.1007/s00010-021-00779-w"
+      },
       {
         "title": "רשימת חברי הכנסת הראשונה — אימות זהות וכהונה בלבד",
         "url": "https://en.wikipedia.org/wiki/List_of_members_of_the_first_Knesset"
@@ -4983,8 +5071,10 @@
     "linguisticOrigin": null,
     "historicalCommunities": null,
     "geographicAssociation": null,
-    "alternateSpellings": [],
-    "metadataNote": "המקור מתעד את חבר הכנסת ולא את האטימולוגיה של שם המשפחה. נדרשת בדיקת מקור ייעודי לפני ייחוס משמעות."
+    "alternateSpellings": [
+      "Zhabotinsky"
+    ],
+    "metadataNote": "הכתיב החלופי מתועד במאמר מחקרי; אין בו הוכחה למקור הגאוגרפי של השם."
   },
   {
     "id": "yehuda-zvi",
