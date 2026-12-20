@@ -5267,5 +5267,86 @@
       "Rappoport"
     ],
     "metadataNote": "המבנה Rapa + Porto מתועד במספר מקורות. ההסבר של Rapa כעורב נתמך בסמל המשפחה ובמקורות מילוניים והיסטוריים, אך הזיהוי המדויק של המקום ואופן שילוב השמות (תוספת גאוגרפית או איחוד משפחות) אינם חד־משמעיים. אין להסיק מן השם בלבד על ייחוס לכהונה או קשר לשושלת הרבנית."
+  },
+  {
+    "id": "rothschild",
+    "name": "רוטשילד",
+    "latin": "Rothschild",
+    "status": "verified",
+    "meaning": "שם משפחה ממקור גרמני, שמשמעותו המילולית 'מגן אדום'. השם קשור לבית שסומן במגן או בשלט אדום.",
+    "history": "לפי ארכיון רוטשילד, יצחק אלחנן, מאבות משפחת הבנקאים במאה ה־16, אימץ את השם בעקבות ביתו ברובע היהודי בפרנקפורט, שנודע בשם Zum roten Schild. השם נשמר גם לאחר שהמשפחה עברה לבית אחר. מאיר אנשל רוטשילד (1744–1812) ייסד את שושלת הבנקאים הידועה.",
+    "sources": [
+      {
+        "title": "ארכיון רוטשילד — מקור השם וסמל המשפחה",
+        "url": "https://www.rothschildarchive.org/family/the_rothschild_name_and_arms/"
+      },
+      {
+        "title": "Dictionary of American Family Names — Rothschild",
+        "url": "https://www.familysearch.org/en/surname?surname=ROTHSCHILD"
+      }
+    ],
+    "linguisticOrigin": "גרמנית תיכונה",
+    "historicalCommunities": "יהדות אשכנז; השם מופיע גם בקרב לא־יהודים בגרמניה",
+    "geographicAssociation": "פרנקפורט על המיין, גרמניה — משפחת הבנקאים הידועה",
+    "alternateSpellings": [],
+    "metadataNote": "מקור שמה של משפחת הבנקאים מתועד בארכיון. משפחות אחרות אימצו את השם באופן בלתי תלוי; אין להסיק ממנו קשר גנאלוגי למשפחת רוטשילד הידועה."
+  },
+  {
+    "id": "montefiore",
+    "name": "מונטיפיורי",
+    "latin": "Montefiore",
+    "status": "verified",
+    "meaning": "שם משפחה איטלקי המשלב את המילים monte (הר או גבעה) ו־fiore (פרח), כלומר 'הר הפרחים'. לפי מוזיאון אנו, השם עשוי להיות גאוגרפי ולנבוע משם יישוב באיטליה. מילון שמות המשפחה בבריטניה ובאירלנד מציע גם אפשרות לשם נוי.",
+    "history": "מוזיאון אנו מתעד את השם בקרב יהודי איטליה מהמאה ה־16 ומקשר אותו לשלושה יישובים שנקראו Montefiore במדינת האפיפיור. נושא השם הידוע סר משה מונטיפיורי (1784–1885), נדבן יהודי בריטי שנולד בליבורנו, פעל למען יהודים ברחבי העולם ולפיתוח היישוב בארץ ישראל. על פי מוזיאון אנו, ייתכן שמשפחות במזרח אירופה אימצו את השם לכבודו במאה ה־19.",
+    "sources": [
+      {
+        "title": "מוזיאון אנו — MONTEFIORE (מחקר שם המשפחה)",
+        "url": "https://dbs.anumuseum.org.il/skn/en/c6/e119935/Family_Name/MONTEFIORE"
+      },
+      {
+        "title": "Dictionary of Family Names in Britain and Ireland (2016) — Montefiore",
+        "url": "https://www.familysearch.org/en/surname?surname=MONTEFIORE"
+      }
+    ],
+    "linguisticOrigin": "איטלקית",
+    "historicalCommunities": "יהודי איטליה, בריטניה ומזרח אירופה",
+    "geographicAssociation": "איטליה — כמה יישובים אפשריים בשם Montefiore",
+    "alternateSpellings": [],
+    "metadataNote": "המשמעות המילולית מבוססת היטב, אולם לא ברור איזה יישוב, אם בכלל, היה מקור השם אצל כל משפחה. אימוץ השם לכבוד מונטיפיורי הוא השערה מחקרית לגבי חלק מהמשפחות בלבד."
+  },
+  {
+    "id": "altshuler",
+    "name": "אלטשולר",
+    "latin": "Altshuler",
+    "status": "verified",
+    "meaning": "שם משפחה יהודי אשכנזי הקשור למילים הגרמניות/יידיות alt (ישן) ו־shul (בית כנסת), ולסיומת er המציינת שיוך. לפי האנציקלופדיה היהודית ומילון שמות המשפחה, אפשר לפרשו כאדם המזוהה עם בית הכנסת הישן. מוזיאון אנו מציין גם זיקה אפשרית ללימוד ולהוראה.",
+    "history": "אחד ממקורות השם המוצעים הוא בית הכנסת הישן אלטשול בפראג, שאינו בית הכנסת אלטנוישול. בית הכנסת הישן נהרס בשנת 1867 ובמקומו נבנה בית הכנסת הספרדי בשנת 1868. מוזיאון אנו מתעד את הצורה Altschul בבוהמיה במאה ה־15; רבי דוד אלטשולר, מפרש המקרא בגליציה במאה ה־18, היה מנושאי השם הידועים.",
+    "sources": [
+      {
+        "title": "מוזיאון אנו — ALTSCHULER / ALTSHULER",
+        "url": "https://dbs.anumuseum.org.il/skn/en/c6/e254593/Family_Name/ALTSCHULER"
+      },
+      {
+        "title": "Dictionary of American Family Names — Altschuler",
+        "url": "https://www.familysearch.org/en/surname?surname=Altschuler"
+      },
+      {
+        "title": "Jewish Encyclopedia — Altschul, Altschuler, Altschueler",
+        "url": "https://sefaria.jewishencyclopedia.com/articles/1335-altschul-altschuler-altschueler"
+      },
+      {
+        "title": "המוזיאון היהודי בפראג — ההיסטוריה של בית הכנסת הספרדי",
+        "url": "https://www.jewishmuseum.cz/en/explore/sites/spanish-synagogue/"
+      }
+    ],
+    "linguisticOrigin": "יידיש וגרמנית",
+    "historicalCommunities": "יהדות אשכנז",
+    "geographicAssociation": "פראג, בוהמיה (כיום צ'כיה) — מקור היסטורי אפשרי",
+    "alternateSpellings": [
+      "Altschuler",
+      "Altschüler",
+      "Altschuller"
+    ],
+    "metadataNote": "הפירוש הלשוני מבוסס, אך לא הוכח שכל נושאי השם קשורים לבית הכנסת בפראג. השם Altschul הוא צורה היסטורית קרובה, ולא ראיה לקרבה משפחתית."
   }
 ]
